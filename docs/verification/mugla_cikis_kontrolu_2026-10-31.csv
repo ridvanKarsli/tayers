@@ -1,0 +1,618 @@
+id;ilce;ad;tuik;eslesme;nufus;bina;alan_ha;guvenli_bolge;kenar_ayrik;dugum_ayrik;ucsb;osm_ana_yol_cikan;osm_tali_yol_cikan;osm_bina_500m;ilk_yol_siniflari;cikis_uzunluk_km;risk_sinifi;risk_puani;bayraklar
+4334;Bodrum;Akyarlar;176247;exact;5760;2;28.2;strict;2;2;2;5;0;2;residential,tertiary;8.3,16.6;Yüksek;41.87;BINA_YOK_TAMPON_ALAN
+4344;Bodrum;Akçaalan;197797;exact;9299;58;15.9;strict;7;7;12;19;0;76;residential;1.8,13.5,11.3,2.3,3.0,1.8,2.1;Düşük;4.31;
+4345;Bodrum;Bahçelievler;197799;exact;6203;128;33.5;strict;5;5;5;22;6;159;residential,tertiary,trunk;26.2,18.0,10.7,13.7,16.6;Düşük;3.63;
+4322;Bodrum;Bahçeyaka;176223;exact;739;10;11.3;strict;2;2;6;3;1;10;residential,track;11.8,21.1;Orta;36.33;
+4315;Bodrum;Bitez;176203;exact;11452;4;3.3;strict;4;4;10;5;0;4;residential,secondary,service,tertiary;3.6,5.0,3.2,3.0;Düşük;12.52;
+4368;Bodrum;Cevat Şakir;60080;exact;4914;199;33.0;strict;9;9;12;26;2;346;residential,tertiary,trunk;2.1,3.3,9.6,5.4,2.4,3.5,10.7,6.2,2.1;;;
+4314;Bodrum;Cumhuriyet;100143;exact;2328;42;12.7;strict;9;9;21;21;4;213;residential,service,tertiary,trunk;5.3,9.9,3.8,3.1,5.5,2.7,4.0,10.2,2.8;Düşük;3.53;
+4338;Bodrum;Dağbelen;176255;exact;763;1;28.2;strict;3;3;5;4;0;1;residential,tertiary,track,unclassified;19.6,41.3,6.5;Orta;32.14;UZUN_CIKIS_41km BINA_YOK_TAMPON_ALAN
+4335;Bodrum;Dereköy;176249;exact;1501;2;28.2;strict;5;5;3;6;0;2;residential,tertiary,track;8.1,9.5,7.6,14.5,7.6;Düşük;9.29;BINA_YOK_TAMPON_ALAN
+4347;Bodrum;Dirmil;197803;exact;7464;4;1.9;strict;2;2;4;2;0;4;residential;21.7,8.3;Yüksek;49.68;
+4366;Bodrum;Eskiçeşme;60078;exact;5133;157;35.2;strict;6;6;14;23;1;242;residential,secondary,tertiary;26.8,47.8,7.8,6.3,28.3,11.7;Düşük;3.04;UZUN_CIKIS_47km
+4349;Bodrum;Farilya;197807;exact;3437;;28.1;strict;3;3;9;3;0;0;residential,secondary,tertiary,track;35.0,17.5,13.3;Orta;36.46;BINA_YOK_TAMPON_ALAN
+4886;Bodrum;Gara Poşet;;unmatched;;2;28.2;strict;3;3;9;3;2;2;residential,service,tertiary;27.3,29.3,10.0;Orta;27.9;BINA_YOK_TAMPON_ALAN
+4348;Bodrum;Geriş;197805;exact;3965;1;28.2;strict;3;3;5;8;0;1;residential,service;22.2,11.0,32.5;Orta;36.54;BINA_YOK_TAMPON_ALAN
+4325;Bodrum;Gökpınar;176229;exact;223;94;15.5;strict;1;1;2;2;1;94;tertiary;29.7;Çok yüksek;74.48;
+4351;Bodrum;Gölbaşı;197811;exact;3386;3;4.0;strict;2;2;10;1;0;3;residential,tertiary;14.8,10.1;Yüksek;46.17;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA
+4355;Bodrum;Gölköy;199787;exact;3648;2;28.1;strict;3;3;7;10;0;2;tertiary;42.1,14.9,14.2;Orta;34.6;UZUN_CIKIS_42km BINA_YOK_TAMPON_ALAN
+4367;Bodrum;Gümbet;60079;exact;3540;143;55.9;strict;9;9;10;26;2;186;residential,tertiary;2.2,5.4,9.4,13.2,6.9,2.4,6.3,2.3,3.0;Düşük;2.71;
+4319;Bodrum;Gümüşlük;176213;exact;4884;4;1.3;strict;1;1;3;2;1;4;residential,secondary;14.3;Çok yüksek;65.47;
+4321;Bodrum;Gündoğan;176219;exact;4472;13;16.4;strict;3;3;8;12;0;13;residential,tertiary;42.7,16.3,18.9;Orta;35.76;UZUN_CIKIS_42km
+4339;Bodrum;Gürece;176257;exact;994;1;28.2;strict;7;7;11;7;0;1;residential,tertiary,trunk,unclassified;3.2,3.2,9.4,7.1,7.7,9.9,15.1;Düşük;7.5;BINA_YOK_TAMPON_ALAN
+4326;Bodrum;Güvercinlik;176231;exact;1827;1;28.1;strict;5;5;9;5;1;1;residential,track,trunk,unclassified;18.3,6.4,22.9,5.4,19.7;Düşük;13.45;BINA_YOK_TAMPON_ALAN
+4343;Bodrum;Karabağ;197795;exact;7451;2;28.2;strict;5;5;6;13;1;2;residential,track,unclassified;11.4,26.6,20.7,16.2,17.1;Düşük;3.57;BINA_YOK_TAMPON_ALAN
+4352;Bodrum;Karaova;197813;fuzzy;6104;1;28.2;strict;5;5;8;13;0;4;residential,secondary,tertiary,unclassified;19.3,43.0,14.2,49.1,13.3;Düşük;10.14;UZUN_CIKIS_49km BINA_YOK_TAMPON_ALAN
+4327;Bodrum;Kemer;176233;exact;421;1;28.1;strict;2;2;5;1;0;1;secondary,tertiary,unclassified;11.6,10.6;Orta;37.23;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4316;Bodrum;Konacık;176205;exact;5603;31;24.7;strict;9;9;13;19;1;28;residential,tertiary,trunk;4.3,3.6,3.4,3.3,5.7,9.6,4.2,4.8,9.3;Düşük;3.62;
+4346;Bodrum;Koyunbaba;197801;exact;2859;2;28.2;strict;3;3;5;13;2;2;residential,secondary,tertiary;11.4,15.4,16.8;Orta;34.05;BINA_YOK_TAMPON_ALAN
+4359;Bodrum;Kumbahçe;60071;exact;4932;23;25.3;strict;6;6;10;27;1;38;residential,service,tertiary;6.6,11.1,4.4,3.8,46.8,3.6;Düşük;3.65;UZUN_CIKIS_46km
+4328;Bodrum;Kumköy;176235;exact;444;;28.2;strict;2;2;4;2;1;0;residential,tertiary,unclassified;28.3,24.8;Yüksek;40.75;BINA_YOK_TAMPON_ALAN
+4350;Bodrum;Küçükbük;197809;exact;1352;37;5.7;strict;3;3;5;4;0;37;residential,tertiary;38.3,24.2,17.6;Orta;22.36;
+4357;Bodrum;Kızılağaç;199791;exact;2790;3;1.3;strict;3;3;4;2;1;3;tertiary,track;6.8,43.0,8.6;Yüksek;46.19;UZUN_CIKIS_43km
+4329;Bodrum;Mazıköy;176237;exact;1191;;28.2;strict;2;2;3;2;0;0;tertiary,unclassified;42.7,63.0;Yüksek;63.65;UZUN_CIKIS_63km BINA_YOK_TAMPON_ALAN
+4317;Bodrum;Mumcular;176209;exact;5314;3;3.6;strict;5;5;7;4;2;4;residential,secondary,service,tertiary,unclassified;19.3,13.4,14.4,42.7,49.8;Düşük;10.67;UZUN_CIKIS_49km
+4353;Bodrum;Müskebi;199783;exact;9523;12;15.5;strict;8;7;10;8;0;13;residential,secondary,trunk,unclassified;11.0,16.4,9.6,6.7,6.4,13.7,29.0;Düşük;3.73;
+4337;Bodrum;Peksimet;176253;exact;2932;;28.2;strict;3;3;3;4;0;0;residential,tertiary;9.4,8.6,10.7;Orta;36.06;BINA_YOK_TAMPON_ALAN
+4330;Bodrum;Pınarlıbelen;176239;exact;1014;;28.2;strict;4;4;7;4;1;0;residential,tertiary,unclassified;30.1,22.7,27.6,20.7;Düşük;19.26;BINA_YOK_TAMPON_ALAN
+4331;Bodrum;Sazköy;176241;exact;666;;28.2;strict;3;3;2;1;3;0;residential,tertiary,track;33.8,19.9,17.1;Orta;28.36;BINA_YOK_TAMPON_ALAN
+4364;Bodrum;Tepecik;60076;exact;836;152;27.9;strict;7;7;10;11;1;230;residential,secondary,service,trunk;29.1,12.1,7.4,31.0,28.7,50.3,12.8;Düşük;2.69;UZUN_CIKIS_50km
+4332;Bodrum;Tepecik (Karaova);176243;exact;481;;28.1;strict;2;2;2;1;0;0;tertiary;11.3,10.9;Orta;37.35;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4369;Bodrum;Torba;60081;exact;2767;23;5.0;strict;3;3;10;4;3;23;residential,unclassified;8.5,5.4,14.8;Yüksek;40.05;
+4318;Bodrum;Turgutreis;176211;exact;6346;115;24.3;strict;5;5;5;13;6;188;residential,tertiary,trunk,unclassified;11.1,17.2,18.9,25.6,15.2;Düşük;3.42;
+4356;Bodrum;Türkbükü;199789;exact;2767;;28.1;strict;3;3;3;10;1;0;residential,tertiary;19.2,43.8,19.9;Orta;34.22;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4363;Bodrum;Türkkuyusu;60075;exact;1683;28;21.0;strict;9;8;10;18;3;111;residential,secondary,trunk;10.2,3.2,25.3,47.0,2.2,2.5,4.4,2.7;Düşük;3.5;UZUN_CIKIS_47km
+4360;Bodrum;Umurca;60072;exact;5552;15;9.0;strict;7;7;11;12;3;24;residential,tertiary;8.0,45.7,10.5,5.9,4.7,3.8,3.9;Düşük;3.72;UZUN_CIKIS_45km
+4929;Bodrum;Villa Aratepe;;unmatched;;37;7.2;strict;2;2;5;5;5;37;residential,service;12.0,28.8;Yüksek;40.06;
+4354;Bodrum;Yahşi;199785;exact;3231;1;28.2;strict;7;7;12;11;0;1;residential,tertiary,trunk,unclassified;16.4,9.6,6.9,4.9,2.4,11.2,3.3;Düşük;6.51;BINA_YOK_TAMPON_ALAN
+4340;Bodrum;Yakaköy;176259;exact;3458;2;28.2;strict;3;3;1;4;4;2;residential,tertiary,track;13.7,4.1,3.2;Orta;36.65;BINA_YOK_TAMPON_ALAN
+4320;Bodrum;Yalıkavak;176215;exact;6706;94;36.7;strict;3;3;5;14;6;91;residential,service,tertiary;26.1,28.7,10.1;Orta;37.19;
+4365;Bodrum;Yeniköy;60077;exact;3438;75;19.7;strict;7;7;11;20;3;167;residential,secondary,tertiary,trunk;11.0,51.0,29.6,29.1,30.7,7.2,5.9;;;UZUN_CIKIS_51km
+4333;Bodrum;Yeniköy (Karaova);176245;exact;962;1;28.2;strict;1;1;5;1;0;1;tertiary,unclassified;27.5;Çok yüksek;69.36;BINA_YOK_TAMPON_ALAN
+4362;Bodrum;Yokuşbaşı;60074;exact;4007;17;14.8;strict;9;8;12;11;7;37;residential,secondary,service,trunk;46.1,10.2,3.9,3.3,24.8,3.0,5.2,3.0;;;UZUN_CIKIS_46km
+4341;Bodrum;Çamarası;176261;exact;2072;;28.2;strict;3;3;7;2;0;0;tertiary,track,unclassified;23.4,45.4,16.9;Orta;35.93;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN
+4323;Bodrum;Çamlık;176225;exact;454;;28.2;strict;3;3;4;4;0;0;tertiary,unclassified;17.7,31.3,17.2;Orta;32.89;BINA_YOK_TAMPON_ALAN
+4361;Bodrum;Çarşı;60073;exact;2895;227;33.5;strict;9;8;10;22;2;269;residential,secondary,tertiary,unclassified;4.3,25.6,12.1,3.4,2.7,3.9,46.5,3.9;;;UZUN_CIKIS_46km
+4358;Bodrum;Çiftlik;199793;exact;2791;1;28.2;strict;5;5;4;9;1;1;residential,tertiary,track;22.2,31.5,26.1,40.6,20.1;Orta;21.37;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4324;Bodrum;Çömlekçi;176227;exact;702;13;27.4;strict;1;1;1;1;0;17;tertiary;10.3;Çok yüksek;68.19;
+4342;Bodrum;Çırkan;197793;exact;12461;217;47.2;strict;9;9;18;27;0;220;residential,tertiary,trunk;3.3,4.2,2.4,3.4,9.3,3.9,5.2,9.8,4.5;Düşük;3.78;
+4336;Bodrum;İslamhaneleri;176251;exact;5059;8;3.5;strict;6;6;7;6;2;8;residential,trunk;5.0,10.3,5.8,5.1,12.9,8.0;Düşük;7.32;
+4915;Dalaman;Akbel;;unmatched;;;28.2;strict;5;5;5;3;1;0;tertiary,track,unclassified;66.0,50.4,150.8,72.8,75.5;Orta;25.34;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_150km BINA_YOK_TAMPON_ALAN
+4386;Dalaman;Akçataş;60108;exact;246;2;28.3;relaxed;3;3;0;3;1;2;residential,track;10.5,7.5,7.5;Orta;29.34;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4394;Dalaman;Altıntas;60116;exact;5900;245;52.1;relaxed;10;8;11;13;1;249;primary,residential,secondary,service,tertiary;2.8,3.0,10.2,13.7,3.1,2.7,13.0,11.8;Düşük;9.72;GUVENLI_BOLGE_RELAXED
+4387;Dalaman;Atakent;60109;exact;2229;155;61.0;relaxed;10;10;9;13;1;152;primary,residential,tertiary,trunk;6.4,10.9,13.5,7.9,7.1,5.4,12.9,29.5,6.3,6.0;Düşük;12.64;GUVENLI_BOLGE_RELAXED
+4388;Dalaman;Bezkese;60110;exact;1621;334;71.2;relaxed;8;8;11;16;1;321;primary,residential,secondary,service,tertiary;11.6,3.8,4.2,4.5,3.8,9.5,16.4,9.5;Düşük;11.47;GUVENLI_BOLGE_RELAXED
+4370;Dalaman;Bozbel;176263;exact;236;;28.2;relaxed;2;2;5;2;0;0;tertiary;53.1,57.9;Yüksek;55.74;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4372;Dalaman;Darıyeri;176267;exact;123;;28.2;strict;2;2;3;2;0;0;tertiary;54.3,69.0;Yüksek;52.67;UZUN_CIKIS_69km BINA_YOK_TAMPON_ALAN
+4389;Dalaman;Ege;60111;exact;5156;572;66.7;relaxed;10;10;13;32;1;598;primary,residential,service,tertiary;12.5,73.3,57.9,53.7,13.2,5.7,4.4,4.4,111.1,21.6;Düşük;7.79;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_111km
+4373;Dalaman;Elcik;176269;exact;862;1;28.2;strict;3;3;5;2;0;1;tertiary,unclassified;86.0,75.6,58.9;Yüksek;42.59;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_86km BINA_YOK_TAMPON_ALAN
+4374;Dalaman;Gürköy;176271;exact;981;8;14.3;strict;2;2;7;2;0;8;residential,tertiary,unclassified;69.7,82.0;Yüksek;61.44;UZUN_CIKIS_82km
+4375;Dalaman;Gürleyk;176273;exact;798;;28.2;strict;2;2;4;5;1;0;tertiary,unclassified;73.0,62.6;Yüksek;55.21;UZUN_CIKIS_73km BINA_YOK_TAMPON_ALAN
+4390;Dalaman;Hürriyet;60112;exact;4203;290;54.5;relaxed;10;10;10;22;1;318;primary,residential,secondary;2.1,9.5,2.0,1.6,2.9,11.9,12.9,15.5,7.6,4.2;Düşük;6.87;GUVENLI_BOLGE_RELAXED
+4376;Dalaman;Kapukargın;176275;exact;1415;43;24.6;strict;2;2;5;3;0;43;residential,track,unclassified;91.9,92.2;Yüksek;53.33;UZUN_CIKIS_92km
+4377;Dalaman;Karacaağaç;176277;exact;325;;28.3;strict;3;3;5;5;1;0;residential,tertiary,unclassified;112.9,67.4,68.2;Yüksek;41.56;UZUN_CIKIS_112km BINA_YOK_TAMPON_ALAN
+4923;Dalaman;Karadere;;unmatched;;1;28.3;strict;2;2;6;4;0;1;residential,track,unclassified;79.7,81.4;Yüksek;53.64;UZUN_CIKIS_81km BINA_YOK_TAMPON_ALAN
+4391;Dalaman;Karaçalı;60113;exact;10552;354;73.4;strict;4;4;10;29;1;318;primary,residential,tertiary;123.4,79.7,57.5,78.7;Düşük;18.2;UZUN_CIKIS_123km
+4378;Dalaman;Kargınkürü;176279;exact;1322;60;52.3;strict;3;3;11;2;0;59;residential,tertiary,track,unclassified;42.9,81.6,84.1;Orta;27.84;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_84km
+4379;Dalaman;Kavacık;176281;exact;231;1;28.2;strict;2;2;4;4;1;1;residential,tertiary,unclassified;51.5,76.3;Yüksek;54.98;UZUN_CIKIS_76km BINA_YOK_TAMPON_ALAN
+4380;Dalaman;Kayadibi;176283;exact;351;3;0.5;strict;3;3;4;1;0;3;residential,tertiary;59.6,94.7,57.2;Yüksek;43.16;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_94km KUCUK_ALAN
+4381;Dalaman;Kızılkaya;176285;exact;376;;28.2;strict;2;2;5;3;1;0;unclassified;56.3,92.2;Yüksek;55.39;UZUN_CIKIS_92km BINA_YOK_TAMPON_ALAN
+4392;Dalaman;Merkez;60114;exact;9680;636;72.2;relaxed;10;10;14;43;1;656;residential,secondary,tertiary;11.4,5.1,19.5,56.9,53.9,5.5,7.0,16.6,79.7,80.8;Düşük;9.78;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_80km
+4382;Dalaman;Narlı;176287;exact;513;;28.2;strict;2;2;3;2;0;0;tertiary,track,unclassified;52.7,85.8;Yüksek;53.4;UZUN_CIKIS_85km BINA_YOK_TAMPON_ALAN
+4383;Dalaman;Sabunlu;176289;exact;311;;28.3;strict;3;3;4;3;0;0;tertiary,unclassified;53.4,52.7,86.9;Orta;38.06;UZUN_CIKIS_86km BINA_YOK_TAMPON_ALAN
+4393;Dalaman;Söğütlüyurt;60115;exact;3100;317;72.6;relaxed;10;10;9;36;0;284;residential,tertiary;2.9,2.7,16.5,8.6,11.7,2.5,2.8,4.7,2.6,2.8;Düşük;7.14;GUVENLI_BOLGE_RELAXED
+4385;Dalaman;Taşbaşı;176293;exact;370;;28.2;strict;1;1;5;2;0;0;tertiary;66.9;Çok yüksek;80.8;UZUN_CIKIS_66km BINA_YOK_TAMPON_ALAN
+4371;Dalaman;Çöğmen;176265;exact;505;;28.2;strict;3;3;5;3;0;0;tertiary,unclassified;68.8,52.2,61.0;Yüksek;42.09;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4384;Dalaman;Şerefler;176291;exact;1921;20;4.7;strict;3;3;9;1;0;28;residential,tertiary;85.4,80.0,50.8;Yüksek;49.46;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_85km
+4395;Datça;Cumalı;176295;exact;874;1;28.3;strict;1;1;5;3;0;1;tertiary;30.1;Çok yüksek;71.25;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4404;Datça;Datça;60117;fuzzy;1397;20;3.6;strict;6;5;7;13;0;33;residential,trunk;7.3,2.7,2.5,9.9,2.5;Düşük;8.4;
+4396;Datça;Emecik;176297;exact;1296;151;37.0;strict;1;1;3;7;4;158;trunk;21.3;Çok yüksek;73;AZ_CIKIS_COK_YOL
+4397;Datça;Hızırşah;176299;exact;645;1;28.3;strict;4;4;5;3;5;1;tertiary,track;5.5,9.7,6.7,5.8;Orta;20.11;BINA_YOK_TAMPON_ALAN
+4398;Datça;Karaköy;176301;exact;921;10;2.4;strict;1;1;3;0;1;10;track;11.6;Çok yüksek;78.66;
+4399;Datça;Kızlan;176303;exact;1662;3;2.0;strict;3;3;2;4;0;3;residential,tertiary;7.9,8.6,7.1;Orta;34.47;
+4400;Datça;Mesudiye;176305;exact;991;64;34.2;strict;1;1;8;3;2;64;tertiary;18.7;Çok yüksek;85.22;AZ_CIKIS_COK_YOL
+4406;Datça;Reşadiye;60119;exact;1464;8;18.9;strict;7;7;8;14;2;8;residential,tertiary,track,trunk;14.9,7.8,8.2,4.5,10.9,5.8,4.0;Düşük;9.5;
+4401;Datça;Sındı;176307;exact;382;1;28.3;strict;1;1;2;1;1;1;tertiary;23.1;Çok yüksek;79.18;BINA_YOK_TAMPON_ALAN
+4402;Datça;Yaka;176309;exact;935;2;28.3;strict;1;1;3;4;6;2;tertiary,track;25.1;Çok yüksek;79.38;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4403;Datça;Yazı;176311;exact;675;;28.3;strict;1;1;5;1;6;0;tertiary;30.8;Çok yüksek;70.94;BINA_YOK_TAMPON_ALAN
+4405;Datça;İskele;60118;exact;14825;208;63.8;relaxed;5;5;7;39;0;197;primary,residential,tertiary,trunk;5.7,5.6,6.5,10.8,8.7;Düşük;6.37;GUVENLI_BOLGE_RELAXED
+4433;Fethiye;Akarca;60120;exact;7130;562;71.8;strict;10;10;15;34;2;542;residential,secondary,tertiary,unclassified;7.9,14.5,5.4,12.6,6.9,3.5,9.6,2.5,2.3,2.0;Düşük;4.94;
+4930;Fethiye;BABUCCU;;unmatched;;582;47.2;strict;5;5;20;27;4;705;residential,secondary,tertiary;2.7,10.5,4.2,2.7,2.7;Düşük;3.26;
+4434;Fethiye;Babataşı;60121;exact;7162;139;63.7;strict;7;7;25;40;2;146;primary,residential,secondary,tertiary;2.5,3.4,2.0,2.3,2.3,2.9,3.0;Düşük;3.45;
+4413;Fethiye;Bozyer;176325;exact;1623;2;28.3;strict;5;5;4;3;3;2;residential,tertiary,track;14.4,13.9,40.5,22.4,19.9;Orta;20.81;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4435;Fethiye;Cami;60122;exact;3413;95;54.4;strict;10;10;21;17;3;112;residential,secondary,tertiary,track;5.9,5.4,4.1,4.4,4.7,4.4,3.7,7.1,12.2,10.1;Düşük;4.07;
+4436;Fethiye;Cumhuriyet;60123;exact;2605;259;36.1;strict;8;8;12;12;2;298;primary,residential,secondary,service,tertiary,track;9.6,6.9,5.5,47.2,2.8,3.6,23.4,4.6;Düşük;5.35;UZUN_CIKIS_47km
+4415;Fethiye;Eldirek;176329;exact;3347;122;68.2;strict;10;10;1;18;1;118;residential,tertiary,track;10.1,9.6,12.5,12.8,8.9,36.3,45.7,13.7,9.4,10.8;Düşük;12.15;UZUN_CIKIS_45km
+4416;Fethiye;Esenköy;176331;exact;8781;72;56.9;strict;10;10;12;14;2;81;residential,tertiary,track,trunk,unclassified;9.1,25.2,18.0,11.3,20.1,11.3,64.9,12.0,11.0,9.1;Düşük;7.51;UZUN_CIKIS_64km
+4425;Fethiye;Faralya;176349;exact;700;14;29.1;strict;1;1;2;5;2;17;service,tertiary;53.9;Çok yüksek;78.86;AZ_CIKIS_COK_YOL UZUN_CIKIS_53km
+4438;Fethiye;Foça;60125;exact;11082;473;72.1;strict;10;10;13;38;3;461;residential,secondary,service,tertiary;8.8,7.4,5.0,4.3,12.4,15.6,3.3,9.7,1.9,2.0;Düşük;4.08;
+4409;Fethiye;Göcek;176317;exact;5149;72;38.6;strict;6;6;11;19;0;73;primary,residential;136.6,57.1,44.6,28.1,88.6,111.0;Düşük;18.87;UZUN_CIKIS_136km
+4417;Fethiye;Gökben;176333;exact;686;;28.3;strict;5;4;3;3;2;0;residential,tertiary,track;18.5,73.7,25.6,43.6;Orta;27.91;UZUN_CIKIS_73km BINA_YOK_TAMPON_ALAN
+4418;Fethiye;Gökçeovacık;176335;exact;399;1;28.3;strict;3;3;3;2;0;1;residential,tertiary,track,unclassified;79.4,49.4,49.6;Yüksek;42.09;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_79km BINA_YOK_TAMPON_ALAN
+4420;Fethiye;Karaağaç;176339;exact;343;16;22.4;strict;2;2;3;2;11;17;track;42.3,45.5;Yüksek;46.04;UZUN_CIKIS_45km
+4421;Fethiye;Karacaören;176341;exact;176;82;47.6;strict;4;4;3;2;3;82;tertiary,track;55.9,44.7,70.7,80.8;Orta;33.27;UZUN_CIKIS_80km
+4439;Fethiye;Karagedik;60126;exact;3428;88;57.9;strict;10;10;9;23;2;96;residential,secondary,track,trunk,unclassified;4.4,41.1,24.9,7.0,5.1,7.8,5.1,5.3,9.3,13.4;Düşük;9.09;UZUN_CIKIS_41km
+4440;Fethiye;Karagözler;60127;exact;2266;137;19.1;strict;3;3;9;4;6;137;residential,service,tertiary;3.2,17.0,2.4;Orta;30.43;
+4424;Fethiye;Karakeçililer;176347;exact;324;19;9.5;strict;3;3;3;10;3;19;residential,service,tertiary;14.8,11.1,7.0;Yüksek;41.21;
+4410;Fethiye;Karaçulha;176319;exact;17372;76;69.9;strict;10;10;5;17;8;68;residential,tertiary,track,unclassified;9.4,9.0,40.0,14.5,12.7,11.8,10.3,42.3,9.2,12.3;Düşük;11;UZUN_CIKIS_42km
+4422;Fethiye;Kargı;176343;exact;2651;81;56.9;strict;7;7;12;11;2;80;residential,tertiary,trunk,unclassified;14.3,9.9,10.0,25.8,10.9,10.5,45.9;Düşük;11.68;UZUN_CIKIS_45km
+4423;Fethiye;Kayaköy;176345;exact;1081;296;45.4;strict;3;3;3;5;3;497;residential,tertiary;13.7,8.7,10.9;Orta;39.55;
+4441;Fethiye;Kesikkapı;60128;exact;2720;243;45.6;strict;8;8;15;23;6;345;primary,residential,secondary,tertiary;2.8,3.7,7.7,12.8,10.5,5.6,4.7,2.2;Düşük;5.49;
+4431;Fethiye;Koruköy;176361;exact;351;;28.3;strict;2;2;4;2;4;0;tertiary,track;22.1,19.1;Yüksek;54.44;BINA_YOK_TAMPON_ALAN
+4914;Fethiye;Kozağaç;;unmatched;;11;3.6;strict;2;2;1;3;4;11;tertiary,track;48.0,19.0;Yüksek;52.46;UZUN_CIKIS_48km
+4430;Fethiye;Kızılbel;176359;fuzzy;290;;28.3;strict;3;3;3;3;2;0;residential,tertiary,track,unclassified;68.5,45.8,33.4;Yüksek;41.41;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4442;Fethiye;Menteşeoğlu;60129;exact;7044;52;59.7;strict;10;10;15;27;2;56;primary,residential,service,tertiary,track;2.7,2.6,1.7,6.2,2.2,1.8,7.7,3.8,2.9,3.4;Düşük;3.5;
+4428;Fethiye;Nif;176355;exact;1441;9;9.4;strict;6;6;5;8;0;9;residential,tertiary,unclassified;69.0,43.5,49.5,57.8,48.1,105.2;Orta;21.4;UZUN_CIKIS_105km
+4443;Fethiye;Patlangıç;60130;exact;15853;292;75.1;strict;10;10;13;36;1;257;primary,residential,secondary;3.3,2.9,3.0,3.0,4.1,4.2,6.6,12.2,2.8,9.4;Düşük;4.82;
+4444;Fethiye;Pazaryeri;60131;exact;8624;63;57.0;strict;10;10;21;39;1;61;primary,residential,service,tertiary;2.6,2.7,3.3,2.9,3.5,5.0,7.2,8.6,2.8,2.8;Düşük;3.16;
+4432;Fethiye;Söğütlü;176363;fuzzy;347;1;28.3;strict;4;4;4;5;0;1;residential,tertiary,track;56.5,39.0,64.4,51.2;Orta;34.47;UZUN_CIKIS_64km BINA_YOK_TAMPON_ALAN
+4445;Fethiye;Taşyaka;60132;exact;13645;226;53.8;strict;8;8;22;38;3;329;primary,residential,secondary,tertiary;7.0,9.1,2.7,2.5,3.7,4.7,4.3,11.6;Düşük;5.99;
+4446;Fethiye;Tuzla;60133;exact;16239;349;38.5;strict;8;8;19;31;4;606;primary,residential,secondary,tertiary;4.3,12.0,3.1,3.8,6.5,9.4,2.0,2.1;;;
+4426;Fethiye;Yakacık;176351;exact;488;1;28.3;strict;4;4;1;3;2;1;residential,tertiary,track;22.8,40.3,24.7,36.8;Orta;33.12;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4427;Fethiye;Yanıklar;176353;exact;2840;11;26.7;strict;7;7;12;18;1;30;track,trunk,unclassified;130.4,9.9,54.6,9.3,32.9,11.3,18.2;Düşük;12.52;UZUN_CIKIS_130km
+4447;Fethiye;Yeni;60134;exact;6817;117;35.8;strict;10;10;24;28;1;160;primary,residential,secondary,tertiary;8.2,7.1,3.5,2.8,13.3,2.5,11.0,4.5,4.0,5.9;Düşük;4.37;
+4412;Fethiye;Yeşilüzümlü;176323;exact;2937;54;8.9;strict;7;7;7;13;0;56;residential,secondary,tertiary;30.2,17.2,33.0,41.0,73.0,44.9,26.7;Düşük;16.39;UZUN_CIKIS_73km
+4407;Fethiye;Çamköy;176313;exact;9539;238;75.3;strict;10;10;16;14;14;206;residential,tertiary,track;9.5,7.5,7.0,8.2,26.5,11.1,10.4,6.8,16.2,8.5;Düşük;7.84;
+4437;Fethiye;Çatalarık;60124;exact;4708;36;30.0;strict;10;10;17;23;2;77;residential,secondary,trunk,unclassified;4.5,8.1,4.7,8.3,4.4,8.7,13.5,10.9,5.0,9.7;Düşük;4.81;
+4414;Fethiye;Çenger;176327;exact;127;1;28.3;strict;5;5;3;4;2;1;residential,tertiary,track,unclassified;39.2,27.2,23.2,78.1,34.8;Orta;26.22;UZUN_CIKIS_78km BINA_YOK_TAMPON_ALAN
+4408;Fethiye;Çiftlik;176315;exact;4431;24;29.4;strict;7;7;13;21;0;29;residential,tertiary,track,trunk;9.2,26.0,11.9,11.0,9.9,12.7,46.2;Düşük;9.8;UZUN_CIKIS_46km
+4411;Fethiye;Ölüdeniz;176321;exact;6364;439;74.7;strict;7;7;13;37;0;414;primary,residential,secondary,service,tertiary;10.6,61.6,29.2,10.4,8.1,17.6,98.2;Düşük;18.35;UZUN_CIKIS_98km
+4429;Fethiye;İncirköy;176357;exact;1208;3;1.0;strict;5;5;4;8;0;3;residential,secondary,tertiary,track;27.2,21.2,28.3,38.4,51.1;Orta;20.27;UZUN_CIKIS_51km
+4419;Fethiye;İnlice;176337;exact;1601;7;0.7;strict;3;3;5;0;0;7;primary,residential,trunk;19.4,50.4,45.0;Orta;34.14;COK_CIKIS_AZ_YOL YALNIZ_TALI_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_50km KUCUK_ALAN OSM_YOL_YOK
+4913;Kavaklıdere;Baklaalanı;;unmatched;;;28.0;strict;1;1;1;1;2;0;unclassified;28.2;Yüksek;49.07;BINA_YOK_TAMPON_ALAN
+4460;Kavaklıdere;Bakırcılar;60172;exact;1017;7;8.3;strict;3;3;4;12;0;8;residential,secondary,tertiary;58.9,27.0,41.8;Orta;30.52;UZUN_CIKIS_58km
+4461;Kavaklıdere;Cumhuriyet;60173;exact;1294;1;28.0;strict;3;3;4;4;0;1;residential,secondary,tertiary,unclassified;27.8,57.6,42.7;Orta;34.87;UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4453;Kavaklıdere;Derebağ;176375;exact;349;;28.0;strict;2;2;4;4;0;0;residential,secondary,tertiary;45.6,35.2;Yüksek;53.41;UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN
+4894;Kavaklıdere;Güymen;;unmatched;;;28.0;strict;1;1;2;1;0;0;tertiary,track;32.0;Yüksek;56.04;BINA_YOK_TAMPON_ALAN
+4454;Kavaklıdere;Kurucuova;176377;fuzzy;318;;28.0;strict;3;3;3;1;1;0;tertiary,track;38.9,77.0,31.4;Orta;25.26;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_77km BINA_YOK_TAMPON_ALAN
+4449;Kavaklıdere;Menteşe;176367;exact;2034;15;20.5;strict;2;2;4;4;0;14;secondary,tertiary;35.5,45.5;Yüksek;57.8;UZUN_CIKIS_45km
+4455;Kavaklıdere;Nebiler;176379;exact;526;41;15.9;strict;1;1;4;2;0;50;residential,tertiary;59.3;Çok yüksek;82.63;UZUN_CIKIS_59km
+4456;Kavaklıdere;Ortaköy;176381;exact;325;;28.0;strict;1;1;2;3;0;0;tertiary;53.6;Çok yüksek;78.5;AZ_CIKIS_COK_YOL UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4457;Kavaklıdere;Salkım;176383;exact;466;2;28.0;strict;3;3;3;6;0;2;secondary,tertiary;59.1,31.7,27.0;Orta;34.85;UZUN_CIKIS_59km BINA_YOK_TAMPON_ALAN
+4921;Kavaklıdere;Sarıyer yaylası;;unmatched;;;28.0;strict;2;2;2;2;2;0;tertiary;37.6,31.5;Yüksek;54.19;BINA_YOK_TAMPON_ALAN
+4462;Kavaklıdere;Yeni;60175;exact;815;1;28.0;strict;3;2;5;1;0;1;secondary;34.1,61.0;Yüksek;56.78;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4458;Kavaklıdere;Yeşilköy;176385;exact;269;;28.0;strict;3;3;3;3;2;0;residential,tertiary,track;28.6,65.9,41.2;Orta;37.75;UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4450;Kavaklıdere;Çamlıbel;176369;exact;565;1;28.0;strict;3;3;4;2;0;1;secondary,tertiary,track,unclassified;43.1,57.5,75.3;Yüksek;42.48;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_75km BINA_YOK_TAMPON_ALAN
+4451;Kavaklıdere;Çamlıyurt;176371;exact;387;;28.0;strict;1;1;4;4;0;0;residential,tertiary;36.0;Çok yüksek;75.72;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4459;Kavaklıdere;Çatak;181466;exact;512;1;28.0;strict;2;2;4;2;0;1;secondary;46.1,80.5;Yüksek;56.6;UZUN_CIKIS_80km BINA_YOK_TAMPON_ALAN
+4452;Kavaklıdere;Çavdır;176373;exact;310;1;28.0;strict;3;3;4;2;0;1;residential,secondary,tertiary;43.6,35.4,91.5;Orta;36.18;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_91km BINA_YOK_TAMPON_ALAN
+4448;Kavaklıdere;Çayboyu;176365;exact;1667;;28.0;strict;3;2;5;6;0;0;residential,secondary,unclassified;61.2,34.6;Yüksek;56.73;UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4909;Köyceğiz;Ahlatburnu;;unmatched;;;28.2;relaxed;1;1;4;1;1;0;residential,track;42.1;Çok yüksek;69.31;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_42km BINA_YOK_TAMPON_ALAN
+4467;Köyceğiz;Akköprü;176395;exact;922;;28.2;relaxed;2;2;3;2;0;0;residential,tertiary;50.6,99.8;Çok yüksek;68.59;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_99km BINA_YOK_TAMPON_ALAN
+4910;Köyceğiz;Ambarlık;;unmatched;;2;28.2;relaxed;2;2;5;2;0;2;residential;37.9,41.6;Yüksek;53.59;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_41km BINA_YOK_TAMPON_ALAN
+4483;Köyceğiz;Balcılar;176427;exact;215;1;28.2;strict;2;2;4;2;3;1;tertiary,unclassified;43.4,45.5;Yüksek;52.16;UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN
+4463;Köyceğiz;Beyobası;176387;exact;3207;5;3.0;relaxed;3;3;4;8;0;5;residential,tertiary;47.3,14.0,12.2;Yüksek;48.68;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_47km
+4468;Köyceğiz;Döğüşbelen;176397;exact;1582;1;28.2;relaxed;4;4;10;5;0;1;residential,tertiary;35.5,31.1,76.2,32.1;Orta;29.75;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_76km BINA_YOK_TAMPON_ALAN
+4469;Köyceğiz;Ekincik;176399;exact;454;29;6.0;strict;1;1;1;5;0;29;tertiary;57.4;Çok yüksek;78.95;AZ_CIKIS_COK_YOL UZUN_CIKIS_57km
+4484;Köyceğiz;Gelişim;60185;exact;4302;3;15.4;relaxed;6;6;15;27;1;4;residential,secondary,trunk;42.0,83.2,19.5,100.8,45.9,18.3;Düşük;15.67;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_100km
+4908;Köyceğiz;Gölyeri;;unmatched;;;28.2;relaxed;3;3;7;3;0;0;residential,tertiary,track,trunk;83.1,38.9,41.7;Orta;39.86;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_83km BINA_YOK_TAMPON_ALAN
+4485;Köyceğiz;Gülpınar;60186;exact;3285;68;18.9;relaxed;6;6;8;26;0;148;residential,secondary,tertiary;82.1,20.7,47.7,20.0,44.3,103.3;Düşük;11.14;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_103km
+4470;Köyceğiz;Hamitköy;176401;exact;1231;49;20.8;relaxed;3;3;3;6;0;41;residential,tertiary;48.9,73.9,36.9;Yüksek;41.78;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_73km
+4471;Köyceğiz;Karaçam;176403;exact;221;;28.2;strict;1;1;1;3;0;0;residential,tertiary;69.7;Çok yüksek;80.13;AZ_CIKIS_COK_YOL UZUN_CIKIS_69km BINA_YOK_TAMPON_ALAN
+4472;Köyceğiz;Kavakarası;176405;exact;662;7;23.3;relaxed;3;3;5;5;2;8;residential,trunk,unclassified;12.1,12.3,11.2;Orta;32.68;GUVENLI_BOLGE_RELAXED
+4473;Köyceğiz;Köyceğiz;176407;exact;1106;2;28.2;relaxed;3;3;4;5;0;2;residential,tertiary,unclassified;14.7,13.9,56.2;Orta;35.71;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_56km BINA_YOK_TAMPON_ALAN
+4474;Köyceğiz;Otmanlar;176409;exact;879;;28.2;strict;2;2;2;3;1;0;tertiary,track;171.8,50.6;Çok yüksek;68.53;UZUN_CIKIS_171km BINA_YOK_TAMPON_ALAN
+4475;Köyceğiz;Pınar;176411;exact;3573;7;16.4;relaxed;3;3;5;1;0;7;residential,tertiary,unclassified;39.0,25.1,18.4;Yüksek;47.3;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA GUVENLI_BOLGE_RELAXED
+4476;Köyceğiz;Sazak;176413;exact;338;1;28.2;strict;2;2;4;3;3;1;residential,tertiary,track;55.7,136.9;Yüksek;59.42;UZUN_CIKIS_136km BINA_YOK_TAMPON_ALAN
+4477;Köyceğiz;Sultaniye;176415;exact;279;33;28.2;strict;2;2;3;4;0;34;tertiary,track,unclassified;70.9,84.2;Yüksek;51.42;UZUN_CIKIS_84km
+4464;Köyceğiz;Toparlar;176389;exact;5924;495;75.3;relaxed;6;6;13;25;0;455;residential,tertiary,trunk;21.8,20.9,42.8,102.5,38.4,81.8;Düşük;14.63;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_102km
+4486;Köyceğiz;Ulucami;60187;exact;2548;243;53.9;relaxed;7;7;7;17;0;236;residential,secondary,tertiary;43.9,21.7,20.4,37.0,128.3,80.5,63.0;Düşük;13.42;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_128km
+4478;Köyceğiz;Yangı;176417;exact;1803;5;2.5;relaxed;3;3;10;6;1;9;residential,tertiary,trunk;17.7,16.4,58.0;Yüksek;46.25;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_58km
+4479;Köyceğiz;Yayla;176419;exact;499;1;28.2;strict;2;2;2;5;0;1;residential,tertiary;122.6,47.9;Yüksek;61.74;UZUN_CIKIS_122km BINA_YOK_TAMPON_ALAN
+4487;Köyceğiz;Yeni;60188;exact;2891;17;10.8;relaxed;6;6;17;12;0;38;residential,tertiary,trunk;45.4,83.5,42.9,19.1,100.9,20.1;Düşük;16.9;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_100km
+4480;Köyceğiz;Yeşilköy;176421;exact;683;5;3.9;relaxed;3;3;6;2;0;9;residential,tertiary,track;98.3,22.0,19.6;Yüksek;43.18;CIKIS_YOLDAN_FAZLA GUVENLI_BOLGE_RELAXED UZUN_CIKIS_98km
+4481;Köyceğiz;Zaferler;176423;exact;604;;28.2;relaxed;4;4;5;4;0;0;residential,tertiary;33.3,74.2,30.1,46.2;Orta;32.54;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_74km BINA_YOK_TAMPON_ALAN
+4482;Köyceğiz;Zeytinalanı;176425;exact;3683;5;1.8;relaxed;3;3;8;7;1;5;residential,tertiary,trunk;55.2,14.9,15.7;Yüksek;46.76;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_55km
+4465;Köyceğiz;Çandır;176391;exact;458;57;23.1;relaxed;2;2;2;7;1;57;track,unclassified;99.5,56.7;Yüksek;56.67;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_99km
+4466;Köyceğiz;Çayhisar;176393;exact;461;1;28.2;strict;1;1;3;1;0;1;tertiary;82.4;Çok yüksek;82.4;UZUN_CIKIS_82km BINA_YOK_TAMPON_ALAN
+4907;Köyceğiz;Çayiçi;;unmatched;;177;55.2;relaxed;7;7;20;11;4;181;residential,secondary,service,tertiary,track,trunk;59.9,35.1,21.4,19.6,127.8,81.6,40.5;Düşük;15.57;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_127km
+4912;Köyceğiz;Çövenli;;unmatched;;;28.2;strict;2;2;2;2;0;0;tertiary,unclassified;148.7,43.9;Yüksek;54.87;UZUN_CIKIS_148km BINA_YOK_TAMPON_ALAN
+4911;Köyceğiz;Özbaşı;;unmatched;;;28.2;relaxed;1;1;6;1;2;0;residential,tertiary,track;36.6;Çok yüksek;72.08;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4493;Marmaris;Adaköy;176439;exact;3284;20;14.5;strict;1;1;1;1;1;21;tertiary,unclassified;16.4;Çok yüksek;77.17;
+4488;Marmaris;Armutalan;176429;exact;11176;491;56.3;strict;2;2;11;32;1;584;residential,service,tertiary,trunk;2.4,2.8;Yüksek;45.72;
+4887;Marmaris;Bahçeli;;unmatched;;68;40.5;strict;2;2;2;4;2;56;tertiary,unclassified;42.5,54.9;Yüksek;49.65;UZUN_CIKIS_54km
+4501;Marmaris;Bayır;176455;exact;641;117;54.1;strict;3;3;6;5;2;126;tertiary,track;39.3,29.8,30.3;Yüksek;43.82;
+4489;Marmaris;Beldibi;176431;exact;4781;209;33.8;strict;6;6;8;21;5;401;residential,tertiary;2.3,1.8,6.1,3.0,2.5,13.2;Düşük;5.98;
+4492;Marmaris;Bozburun;176437;exact;1254;340;50.1;strict;2;2;2;4;5;339;residential,tertiary;48.3,51.4;Yüksek;51.13;UZUN_CIKIS_51km
+4514;Marmaris;Camiavlu;650689;exact;4403;387;59.2;relaxed;10;10;18;22;4;424;residential,service,tertiary,trunk;2.4,2.4,2.8,3.6,2.9,8.2,60.2,3.6,13.3,20.6;Düşük;7.24;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_60km
+4893;Marmaris;Cumhuriyet;;unmatched;;266;48.6;strict;2;1;6;5;3;268;unclassified;49.7;Çok yüksek;66.17;AZ_CIKIS_COK_YOL UZUN_CIKIS_49km
+4895;Marmaris;Dirsek;;unmatched;;;28.3;none;;;;0;0;0;;;;;DEGERLENDIRILEMEDI GUVENLI_BOLGE_NONE BINA_YOK_TAMPON_ALAN OSM_YOL_YOK
+4517;Marmaris;Gölenye;909382;exact;5155;538;63.9;strict;6;6;5;35;0;538;residential,tertiary;21.3,6.7,12.7,10.0,19.0,59.7;Orta;23.72;UZUN_CIKIS_59km
+4509;Marmaris;Hatipirimi;60196;exact;3796;367;56.7;relaxed;10;10;14;33;0;463;residential,tertiary,trunk;2.1,6.4,13.5,20.1,3.0,26.3,44.6,73.2,2.0,26.4;Düşük;5.97;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_73km
+4496;Marmaris;Hisarönü;176445;exact;3612;195;49.4;strict;5;5;3;8;3;200;residential,secondary,track;35.9,27.2,24.9,18.7,21.0;Orta;26.11;
+4497;Marmaris;Karaca;176447;exact;778;109;42.8;strict;4;4;4;5;4;111;service,tertiary,track;24.5,18.7,19.1,26.2;Orta;33.63;
+4506;Marmaris;Karşıyaka;292417;exact;6311;372;41.9;strict;6;6;11;23;7;520;residential,tertiary;5.9,3.7,3.0,2.3,2.8,12.8;Düşük;6.77;
+4888;Marmaris;Kastabos;;unmatched;;;28.3;strict;4;4;0;0;9;0;track;26.6,61.3,20.9,23.2;Orta;36.92;YALNIZ_TALI_YOL UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4510;Marmaris;Kemeraltı;60197;exact;6890;430;50.4;relaxed;10;10;16;38;0;530;residential,secondary,tertiary,trunk;2.1,25.6,7.9,14.5,2.0,4.6,1.9,3.4,2.1,58.7;Düşük;3.62;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_58km
+4890;Marmaris;Kızılköy;;unmatched;;44;22.9;strict;2;2;3;2;3;45;tertiary;43.6,38.1;Yüksek;50.02;UZUN_CIKIS_43km
+4889;Marmaris;Kızılyer;;unmatched;;233;58.9;strict;2;2;5;5;5;214;residential,tertiary,unclassified;43.7,51.0;Yüksek;43.75;UZUN_CIKIS_51km
+4498;Marmaris;Orhaniye;176449;exact;1656;150;42.4;strict;3;3;0;9;2;141;residential,track;45.5,28.1,28.5;Yüksek;51.4;UZUN_CIKIS_45km
+4499;Marmaris;Osmaniye;176451;exact;469;66;28.6;strict;4;4;4;4;5;65;residential,tertiary,track,unclassified;77.4,17.5,35.9,23.9;Orta;39.55;UZUN_CIKIS_77km
+4511;Marmaris;Sarıana;60198;exact;4268;196;29.7;strict;6;6;11;15;4;345;residential,tertiary;4.4,38.6,1.9,2.7,2.2,3.4;Düşük;3.71;
+4502;Marmaris;Selimiye;176457;exact;1325;306;57.1;strict;2;2;3;7;1;317;residential,secondary,tertiary;42.3,39.9;Yüksek;56.31;UZUN_CIKIS_42km
+4515;Marmaris;Sinan;679514;exact;3663;516;56.9;strict;10;10;11;19;5;506;residential,tertiary;2.1,2.7,3.4,2.1,2.4,1.8,2.2,1.9,6.0,3.1;Düşük;10.13;
+4512;Marmaris;Siteler;60199;exact;6939;405;56.5;relaxed;10;10;22;24;1;467;residential,secondary,tertiary;26.5,20.7,2.8,2.3,2.3,2.0,2.5,3.9,2.1,1.9;Düşük;5.82;GUVENLI_BOLGE_RELAXED
+4503;Marmaris;Söğüt;176459;exact;1808;189;61.7;strict;2;2;8;5;0;186;residential,tertiary;51.9,41.6;Yüksek;56.42;UZUN_CIKIS_51km
+4504;Marmaris;Taşlıca;176461;exact;438;264;44.7;strict;1;1;2;6;3;262;tertiary;52.7;Çok yüksek;76.3;AZ_CIKIS_COK_YOL UZUN_CIKIS_52km
+4513;Marmaris;Tepe;60200;exact;6660;239;35.5;strict;6;6;10;19;1;398;residential,secondary,tertiary;3.1,3.4,2.4,2.1,3.7,5.1;Düşük;3.24;
+4505;Marmaris;Turgut;176463;exact;815;203;53.6;strict;3;3;6;6;2;207;residential,secondary,unclassified;34.9,28.0,38.7;Orta;39.18;
+4491;Marmaris;Turunç;176435;exact;2084;328;64.9;strict;2;2;3;10;2;312;residential,tertiary;38.8,19.9;Çok yüksek;70.01;
+4500;Marmaris;Yeşilbelde;176453;exact;242;82;35.4;strict;6;6;3;3;4;88;tertiary,track,unclassified;20.4,15.4,8.0,14.0,103.8,28.7;Orta;29.22;UZUN_CIKIS_103km
+4516;Marmaris;Yeşilova;752949;exact;1112;153;50.3;strict;2;2;3;11;4;144;secondary,tertiary,unclassified;45.9,48.6;Yüksek;53.69;UZUN_CIKIS_48km
+4507;Marmaris;Çamdibi;60194;exact;3714;417;65.1;strict;10;10;14;32;4;463;residential,secondary,trunk;21.6,26.5,3.1,2.6,2.7,2.4,2.2,2.1,3.3,3.8;Düşük;4.65;
+4494;Marmaris;Çamlı;176441;fuzzy;1029;88;42.1;strict;3;3;3;2;9;88;residential,service,tertiary,track;21.5,67.1,17.4;Orta;37.29;UZUN_CIKIS_67km
+4495;Marmaris;Çetibeli;176443;exact;538;126;48.0;strict;7;7;4;7;7;122;residential,tertiary,track,trunk,unclassified;17.3,60.3,40.2,17.1,59.5,31.7,74.6;Orta;23.81;UZUN_CIKIS_74km
+4508;Marmaris;Çıldır;60195;exact;6458;456;51.6;relaxed;10;10;13;30;0;532;residential,secondary,tertiary,trunk;73.0,28.4,44.8,26.6,3.3,6.6,13.2,20.7,1.7,1.9;Düşük;4.9;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_73km
+4490;Marmaris;İçmeler;176433;exact;2074;455;66.4;strict;6;6;6;24;2;444;residential,service,tertiary;9.2,21.1,11.6,60.7,19.6,5.6;Orta;21.42;UZUN_CIKIS_60km
+4520;Menteşe;Akkaya;175989;exact;1020;;28.1;strict;1;1;3;6;0;0;residential,tertiary;8.9;Çok yüksek;75.31;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4539;Menteşe;Akyer;176027;exact;67;;28.1;strict;1;1;1;2;1;0;tertiary;49.6;Çok yüksek;73.06;UZUN_CIKIS_49km BINA_YOK_TAMPON_ALAN
+4519;Menteşe;Akçaova;175987;exact;1770;8;12.8;strict;6;5;6;10;1;8;residential,secondary,service,trunk;15.3,9.1,6.5,5.0,9.0;Düşük;11.71;
+4549;Menteşe;Algı;176047;exact;371;1;28.1;strict;4;4;5;5;0;1;secondary,tertiary,track,unclassified;26.2,47.0,25.1,18.3;Orta;23.58;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4540;Menteşe;Avcılar;176029;exact;210;1;28.1;strict;2;2;3;3;0;1;tertiary,track;64.4,61.0;Yüksek;47.74;UZUN_CIKIS_64km BINA_YOK_TAMPON_ALAN
+4573;Menteşe;Balıbey;60050;exact;282;27;3.7;strict;5;5;25;6;0;268;residential,tertiary;3.1,2.4,13.5,3.8,3.1;Düşük;3.32;
+4565;Menteşe;Bayır;176081;exact;6791;56;21.9;strict;6;6;18;20;0;62;residential,tertiary,trunk,unclassified;2.7,3.9,3.9,20.6,2.4,1.9;Düşük;4.92;
+4541;Menteşe;Bozyer;176031;exact;201;1;28.1;strict;2;2;2;4;0;1;tertiary;60.0,62.2;Yüksek;49.32;UZUN_CIKIS_62km BINA_YOK_TAMPON_ALAN
+4574;Menteşe;Camikebir;60051;exact;761;1;28.1;strict;10;10;25;18;1;214;residential,secondary,tertiary;2.8,3.2,2.9,6.8,10.1,13.5,10.4,15.1,2.1,31.5;Düşük;4.23;BINA_YOK_TAMPON_ALAN
+4564;Menteşe;Dağdibi;176079;exact;294;;28.1;strict;2;2;4;4;0;0;tertiary,unclassified;11.6,21.2;Yüksek;46.43;BINA_YOK_TAMPON_ALAN
+4550;Menteşe;Dağpınar;176051;exact;415;1;28.2;strict;2;2;4;9;0;1;residential,secondary,tertiary,track;51.3,55.0;Yüksek;54.06;UZUN_CIKIS_55km BINA_YOK_TAMPON_ALAN
+4551;Menteşe;Denizova;176053;exact;713;1;28.2;strict;2;2;4;4;3;1;residential,tertiary;33.6,30.9;Yüksek;50.3;BINA_YOK_TAMPON_ALAN
+4552;Menteşe;Derinkuyu;176055;exact;397;;28.2;strict;2;2;3;3;0;0;tertiary,unclassified;24.1,34.2;Yüksek;48.13;BINA_YOK_TAMPON_ALAN
+4901;Menteşe;Deveahırı;;unmatched;;;28.1;strict;1;1;2;3;0;0;tertiary;51.9;Çok yüksek;69.42;AZ_CIKIS_COK_YOL UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4543;Menteşe;Dokuzçam;176035;exact;406;1;28.0;strict;3;3;5;3;0;1;residential,secondary,tertiary;47.6,42.5,97.9;Yüksek;41.22;UZUN_CIKIS_97km BINA_YOK_TAMPON_ALAN
+4553;Menteşe;Doğan;176057;exact;770;;28.1;strict;4;4;6;4;0;0;secondary,tertiary,track;25.2,44.3,10.7,13.6;Orta;20.02;UZUN_CIKIS_44km BINA_YOK_TAMPON_ALAN
+4581;Menteşe;Düğerek;60059;exact;5815;8;9.2;strict;4;4;5;14;0;8;residential,tertiary,unclassified;8.5,3.1,3.4,13.0;Düşük;13.06;
+4570;Menteşe;Emirbeyazıt;60047;exact;12548;194;26.8;strict;10;10;26;25;0;462;residential,secondary,tertiary;15.7,2.2,2.5,1.8,15.0,6.1,2.4,9.9,21.0,9.3;;;
+4544;Menteşe;Esençay;176037;exact;399;2;28.0;strict;1;1;1;2;1;2;residential,tertiary;60.8;Çok yüksek;75.63;UZUN_CIKIS_60km BINA_YOK_TAMPON_ALAN
+4903;Menteşe;Eskiyalar;;unmatched;;;28.1;strict;2;2;4;3;0;0;residential,tertiary;32.3,68.3;Yüksek;45.01;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4898;Menteşe;Eğribucak;;unmatched;;;28.1;strict;2;2;5;3;0;0;tertiary,unclassified;35.3,51.2;Orta;38.04;UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4523;Menteşe;Fadıl;175995;exact;240;1;28.1;strict;2;2;3;2;0;1;tertiary,unclassified;49.3,52.8;Yüksek;52.6;UZUN_CIKIS_52km BINA_YOK_TAMPON_ALAN
+4524;Menteşe;Gazeller;175997;exact;432;1;28.1;strict;4;4;8;6;0;1;service,tertiary,trunk;21.5,80.7,53.5,33.2;Düşük;19.81;UZUN_CIKIS_80km BINA_YOK_TAMPON_ALAN
+4522;Menteşe;Gevenes;175993;exact;881;1;28.1;strict;2;2;4;4;1;1;tertiary,track;8.9,14.4;Yüksek;53.57;BINA_YOK_TAMPON_ALAN
+4538;Menteşe;Göktepe;176025;exact;373;1;28.0;strict;3;3;2;4;0;1;residential,secondary,tertiary,track;73.5,63.6,65.2;Orta;38.86;UZUN_CIKIS_73km BINA_YOK_TAMPON_ALAN
+4525;Menteşe;Gülağzı;175999;exact;1361;;28.1;strict;4;4;10;5;0;0;residential,secondary,tertiary;9.1,7.8,9.1,20.0;Orta;24.12;BINA_YOK_TAMPON_ALAN
+4545;Menteşe;Günlüce;176039;exact;301;8;0.6;strict;1;1;3;1;0;9;residential,tertiary;53.1;Çok yüksek;78.02;UZUN_CIKIS_53km KUCUK_ALAN
+4580;Menteşe;Hacırüstem;60058;exact;415;5;2.6;strict;3;3;18;7;0;36;residential;7.0,3.6,3.5;Düşük;19.99;
+4566;Menteşe;Kafaca;176083;exact;1662;1;28.1;strict;4;4;7;10;0;1;residential,tertiary,unclassified;5.5,17.7,7.5,26.9;Orta;24.76;BINA_YOK_TAMPON_ALAN
+4537;Menteşe;Karacaören;176023;exact;82;;28.1;strict;1;1;2;1;0;0;tertiary;24.7;Çok yüksek;70.33;BINA_YOK_TAMPON_ALAN
+4571;Menteşe;Karamehmet;60048;exact;8883;6;3.5;strict;7;7;24;9;0;292;residential,secondary,tertiary;6.6,3.4,3.0,2.6,3.3,10.4,13.5;Düşük;2.94;
+4577;Menteşe;Karşıyaka;60054;exact;3517;138;32.7;strict;9;9;22;23;2;241;residential,tertiary,unclassified;2.9,4.4,2.6,2.7,2.8,2.8,31.8,9.5,5.0;Düşük;5.17;
+4572;Menteşe;Kiramettin;60049;exact;1296;2;28.1;strict;10;10;24;18;0;89;residential,tertiary,unclassified;2.5,3.3,3.8,7.6,10.2,15.8,9.8,20.5,3.2,31.5;Düşük;4.46;BINA_YOK_TAMPON_ALAN
+4527;Menteşe;Kozağaç;176003;exact;289;1;28.1;strict;2;2;2;3;0;1;tertiary;12.1,68.4;Yüksek;53.46;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4555;Menteşe;Kuyucak;176061;exact;373;;28.2;strict;3;3;2;4;0;0;tertiary,track;22.4,24.7,46.5;Yüksek;40.76;UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4546;Menteşe;Kuzluk;176041;exact;166;1;28.1;strict;3;3;3;2;0;1;residential,tertiary;65.1,53.8,58.1;Orta;32.51;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4905;Menteşe;Kuzualan;;unmatched;;;28.1;strict;1;1;1;2;1;0;unclassified;51.7;Çok yüksek;69.39;UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4899;Menteşe;Köknar;;unmatched;;;28.1;strict;2;2;4;2;0;0;tertiary;45.8,43.8;Yüksek;47.8;UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN
+4582;Menteşe;Kötekli;99562;exact;21086;21;29.9;strict;10;10;15;17;1;25;residential,service,tertiary,track,unclassified;6.1,5.9,11.0,3.1,15.1,14.9,8.2,43.1,3.2,35.3;Düşük;5.22;UZUN_CIKIS_43km
+4900;Menteşe;Köyyeri;;unmatched;;;28.1;strict;2;2;7;1;0;0;tertiary,unclassified;35.9,50.7;Orta;39.15;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_50km BINA_YOK_TAMPON_ALAN
+4554;Menteşe;Kıran;176059;exact;745;;28.2;strict;4;4;3;6;0;0;residential,tertiary,track;27.4,34.2,64.0,55.4;Orta;34.08;UZUN_CIKIS_64km BINA_YOK_TAMPON_ALAN
+4902;Menteşe;Kırıkalan;;unmatched;;1;28.1;strict;2;2;2;1;0;1;tertiary;34.0,66.5;Yüksek;47.93;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_66km BINA_YOK_TAMPON_ALAN
+4556;Menteşe;Meke;176063;exact;258;1;28.1;strict;3;3;10;4;2;1;secondary,tertiary;21.6,27.3,64.9;Orta;31.84;UZUN_CIKIS_64km BINA_YOK_TAMPON_ALAN
+4528;Menteşe;Muratlar;176005;exact;488;1;28.1;strict;2;2;8;3;0;1;tertiary,track,unclassified;47.0,41.3;Yüksek;47.11;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4569;Menteşe;Muslihittin;60046;exact;12873;299;43.5;strict;10;10;28;34;0;378;residential,secondary,service,tertiary,unclassified;9.0,9.9,2.6,2.6,2.8,6.1,2.9,14.7,32.8,20.6;Düşük;3.68;
+4576;Menteşe;Müştakbey;60053;exact;818;25;5.8;strict;10;9;19;12;1;292;residential,secondary,tertiary,unclassified;2.9,9.0,14.1,2.5,2.7,15.3,7.1,10.9,3.4;Düşük;3.39;
+4579;Menteşe;Orhaniye;60057;exact;14392;230;39.8;strict;10;10;23;33;0;410;residential,secondary,tertiary;6.0,37.5,9.1,2.0,1.6,2.8,1.6,11.9,14.2,10.7;Düşük;3.27;
+4578;Menteşe;Orta;60055;exact;687;3;1.3;strict;4;4;17;4;0;217;residential;2.9,2.9,4.4,10.9;Düşük;11.12;
+4529;Menteşe;Ortaköy;176007;exact;2699;1;28.1;strict;6;6;7;5;0;1;residential,tertiary,track,trunk;7.4,7.2,5.3,9.6,9.0,8.1;Düşük;11.7;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4531;Menteşe;Paşapınarı;176011;exact;357;10;18.2;strict;6;6;18;9;1;17;residential,tertiary,trunk;19.6,4.7,20.5,23.1,4.9,12.3;Düşük;6.38;
+4532;Menteşe;Salihpaşalar;176013;exact;493;8;17.6;strict;2;2;6;3;0;17;track,trunk;13.3,7.2;Orta;34.5;
+4557;Menteşe;Sarnıç;176065;exact;450;;28.2;strict;2;2;3;4;0;0;residential,tertiary,track,unclassified;35.0,51.7;Yüksek;56.08;UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4547;Menteşe;Sungur;176043;exact;207;;28.0;strict;2;2;2;3;0;0;secondary;72.3,56.9;Yüksek;50.31;UZUN_CIKIS_72km BINA_YOK_TAMPON_ALAN
+4533;Menteşe;Taşlı;176015;exact;576;1;28.1;strict;2;2;4;4;0;1;tertiary;39.2,68.6;Yüksek;45.77;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4534;Menteşe;Yaraş;176017;exact;862;;28.1;strict;3;3;7;2;0;0;track,trunk;12.6,12.0,38.0;Orta;31.27;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4535;Menteşe;Yemişendere;176019;exact;334;;28.1;strict;2;2;2;2;0;0;tertiary;41.3,61.1;Yüksek;51.26;UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4558;Menteşe;Yenibağyaka;176067;exact;284;;28.1;strict;3;3;3;3;0;0;tertiary,unclassified;23.2,34.6,21.5;Orta;31.08;BINA_YOK_TAMPON_ALAN
+4559;Menteşe;Yenice;176069;exact;1328;1;28.1;strict;3;3;5;4;0;1;residential,tertiary;15.1,29.6,16.3;Orta;21.48;BINA_YOK_TAMPON_ALAN
+4518;Menteşe;Yeniköy;140581;exact;4838;68;30.6;strict;5;4;5;20;1;127;residential,tertiary;16.8,8.4,6.8,3.5;Düşük;18.14;
+4560;Menteşe;Yeniköy (Yerkesik);176071;exact;231;;28.1;strict;3;3;3;4;2;0;residential,secondary,track;20.2,21.7,38.0;Orta;33.57;BINA_YOK_TAMPON_ALAN
+4567;Menteşe;Yerkesik;176085;exact;2549;3;3.2;strict;5;5;9;7;0;3;residential,secondary,tertiary,unclassified;19.7,13.6,30.9,19.8,27.1;Düşük;13.89;
+4568;Menteşe;Yeşilyurt;176087;exact;2219;2;28.1;strict;2;2;4;8;1;2;residential,secondary,tertiary;9.6,14.1;Yüksek;56.26;BINA_YOK_TAMPON_ALAN
+4536;Menteşe;Yörükoğlu;176021;exact;505;;28.1;strict;2;2;4;3;0;0;tertiary;40.6,49.0;Yüksek;48.47;UZUN_CIKIS_49km BINA_YOK_TAMPON_ALAN
+4561;Menteşe;Zeytin;176073;exact;294;105;35.3;strict;2;2;3;4;1;104;secondary,tertiary;51.2,34.3;Yüksek;56.44;UZUN_CIKIS_51km
+4521;Menteşe;Çakmak;175991;exact;194;1;28.1;strict;2;2;5;3;0;1;tertiary,trunk;60.0,41.2;Yüksek;46.37;UZUN_CIKIS_60km BINA_YOK_TAMPON_ALAN
+4542;Menteşe;Çamoluk;176033;exact;328;1;28.0;strict;2;2;2;1;0;1;tertiary;87.6,75.7;Yüksek;46.08;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_87km BINA_YOK_TAMPON_ALAN
+4563;Menteşe;Çiftlik;176077;exact;369;1;28.1;strict;3;3;4;4;0;1;residential,tertiary,track,unclassified;14.4,28.0,42.9;Orta;34.1;UZUN_CIKIS_42km BINA_YOK_TAMPON_ALAN
+4562;Menteşe;Çırpı;176075;exact;207;;28.1;strict;1;1;1;2;0;0;tertiary;19.3;Çok yüksek;71.94;BINA_YOK_TAMPON_ALAN
+4904;Menteşe;Öteyüz;;unmatched;;;28.1;strict;1;1;2;1;0;1;tertiary,unclassified;63.5;Çok yüksek;69.15;UZUN_CIKIS_63km BINA_YOK_TAMPON_ALAN
+4530;Menteşe;Özlüce;176009;exact;348;1;28.1;strict;2;2;2;4;1;1;residential,tertiary;31.1,71.8;Yüksek;47.82;UZUN_CIKIS_71km BINA_YOK_TAMPON_ALAN
+4526;Menteşe;İkizce;176001;fuzzy;395;1;28.1;strict;2;2;2;2;3;1;tertiary;9.3,12.9;Yüksek;45.26;BINA_YOK_TAMPON_ALAN
+4906;Menteşe;İkizce;;unmatched;;;28.1;strict;2;2;2;2;1;0;residential,tertiary;69.8,55.3;Yüksek;45.17;UZUN_CIKIS_69km BINA_YOK_TAMPON_ALAN
+4548;Menteşe;Şenyayla;176045;exact;180;1;28.1;strict;2;2;3;5;0;1;tertiary;46.3,54.3;Yüksek;54.2;UZUN_CIKIS_54km BINA_YOK_TAMPON_ALAN
+4575;Menteşe;Şeyh;60052;exact;860;42;6.4;strict;10;8;26;15;1;285;residential,tertiary;2.7,2.0,7.3,3.1,31.9,14.3,2.6,9.6;Düşük;3.68;
+4701;Milas;Ahmetçavuş-Hayıtlı;60217;exact;8664;3;1.1;strict;8;8;20;9;0;9;residential,tertiary,unclassified;4.1,3.9,4.8,19.3,38.5,21.4,6.0,5.0;Düşük;3.57;
+4589;Milas;Akkovanlık;176477;exact;1040;1;28.0;strict;2;2;5;1;0;1;tertiary,unclassified;33.8,31.4;Yüksek;45.82;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4654;Milas;Akyol;176607;exact;670;1;28.1;strict;3;3;7;2;0;1;residential,tertiary,unclassified;3.5,14.9,2.5;Orta;23.54;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4660;Milas;Akçakaya;176619;exact;309;1;28.2;strict;2;2;3;2;0;1;tertiary,unclassified;41.5,59.9;Yüksek;56.91;UZUN_CIKIS_59km BINA_YOK_TAMPON_ALAN
+4676;Milas;Akçalı;176653;exact;274;;28.0;strict;1;1;3;2;1;0;tertiary;34.9;Çok yüksek;78.22;BINA_YOK_TAMPON_ALAN
+4661;Milas;Alatepe;176621;exact;358;1;28.2;relaxed;2;2;3;4;0;1;tertiary;81.0,95.5;Yüksek;50.89;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_95km BINA_YOK_TAMPON_ALAN
+4590;Milas;Alaçam;176479;exact;267;2;28.1;strict;2;2;2;1;1;2;tertiary,track;19.9,13.6;Yüksek;45.57;BINA_YOK_TAMPON_ALAN
+4591;Milas;Aslanyaka;176481;exact;199;;28.1;strict;1;1;2;1;0;0;secondary,tertiary;22.2;Çok yüksek;78.63;BINA_YOK_TAMPON_ALAN
+4592;Milas;Avşar;176483;exact;356;;28.1;strict;2;2;3;4;0;0;residential,tertiary;6.6,27.8;Orta;36.26;BINA_YOK_TAMPON_ALAN
+4702;Milas;Aydınlıkevler;60218;exact;9596;7;25.7;strict;10;10;21;24;2;10;residential,tertiary,trunk,unclassified;6.9,3.6,2.6,3.6,3.1,22.6,29.1,2.7,3.2,3.6;Düşük;3.45;
+4588;Milas;Ağaçlıhüyük;176475;exact;785;1;28.1;strict;4;4;5;4;1;1;tertiary,track,trunk;5.0,5.5,12.9,10.0;Düşük;15.55;BINA_YOK_TAMPON_ALAN
+4587;Milas;Bafa;176473;exact;1292;3;1.4;strict;4;4;5;10;0;3;residential;35.8,26.9,25.1,43.5;Orta;24.97;UZUN_CIKIS_43km
+4594;Milas;Baharlı;176487;exact;440;1;28.1;strict;1;1;6;3;0;1;tertiary;4.8;Yüksek;64.76;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4595;Milas;Bahçe;176489;fuzzy;430;;28.1;strict;1;1;1;3;1;0;tertiary,track;4.3;Çok yüksek;66.33;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4596;Milas;Bahçeburun;176491;exact;560;1;28.1;strict;3;3;3;4;0;1;tertiary;46.2,9.8,27.8;Orta;24.35;UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4597;Milas;Balcılar;176493;exact;576;1;28.1;strict;3;3;5;3;1;1;residential,tertiary,track,unclassified;22.0,30.4,42.5;Orta;27.63;UZUN_CIKIS_42km BINA_YOK_TAMPON_ALAN
+4662;Milas;Bayır;176623;exact;348;1;28.2;strict;2;2;3;2;0;1;secondary,tertiary,unclassified;34.3,56.2;Yüksek;55.54;UZUN_CIKIS_56km BINA_YOK_TAMPON_ALAN
+4593;Milas;Bağdamları;176485;exact;1288;1;28.1;strict;1;1;11;1;0;1;tertiary;27.1;Çok yüksek;77.47;BINA_YOK_TAMPON_ALAN
+4598;Milas;Beyciler;176495;exact;236;;28.2;strict;1;1;3;1;0;0;tertiary;25.1;Çok yüksek;74.61;BINA_YOK_TAMPON_ALAN
+4583;Milas;Beçin;176465;exact;4901;4;4.4;strict;2;2;2;4;0;4;secondary;3.2,21.2;Yüksek;46.94;
+4663;Milas;Bozalan;176625;exact;556;;28.2;strict;2;2;2;4;1;0;residential,tertiary,track;55.3,52.7;Yüksek;53.95;UZUN_CIKIS_55km BINA_YOK_TAMPON_ALAN
+4628;Milas;Bozbük;176555;exact;685;95;22.8;strict;3;3;2;2;3;95;residential,tertiary,track;49.2,40.6,48.3;Orta;25.49;UZUN_CIKIS_49km
+4655;Milas;Boğaziçi;176609;exact;3634;;28.1;strict;2;2;3;2;0;0;residential,unclassified;4.1,12.0;Yüksek;47.13;BINA_YOK_TAMPON_ALAN
+4703;Milas;Burgaz;60219;exact;6947;2;28.1;strict;10;9;21;40;3;38;residential,tertiary,trunk,unclassified;2.1,6.4,2.2,2.3,23.6,2.3,33.9,2.9,18.8;Düşük;3.28;BINA_YOK_TAMPON_ALAN
+4704;Milas;Cumhuriyet;60220;exact;10533;56;30.4;strict;5;5;20;32;0;85;residential,secondary,tertiary,trunk,unclassified;40.8,17.6,26.1,25.7,8.8;Düşük;5.13;UZUN_CIKIS_40km
+4607;Milas;Damlıboğaz;176513;exact;422;;28.1;strict;3;3;2;3;1;0;residential,track,unclassified;16.2,12.4,12.0;Orta;22.58;BINA_YOK_TAMPON_ALAN
+4679;Milas;Danişment;176659;exact;250;;28.0;strict;1;1;6;1;0;0;tertiary,trunk;32.0;Çok yüksek;77.49;BINA_YOK_TAMPON_ALAN
+4608;Milas;Demirciler;176515;exact;226;55;46.2;strict;2;2;2;3;0;51;residential,tertiary,track;40.6,23.1;Yüksek;46.65;UZUN_CIKIS_40km
+4666;Milas;Dere;176631;exact;270;;28.2;strict;2;2;5;2;0;0;tertiary;36.6,70.0;Yüksek;48.67;UZUN_CIKIS_70km BINA_YOK_TAMPON_ALAN
+4680;Milas;Derince;176661;exact;508;1;28.0;strict;2;2;5;5;0;1;tertiary,trunk;35.0,53.7;Yüksek;40.56;UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4609;Milas;Dibekdere;176517;exact;333;2;28.1;strict;2;2;6;3;0;3;tertiary,trunk;18.4,26.7;Orta;36.39;BINA_YOK_TAMPON_ALAN
+4656;Milas;Dörttepe;176611;exact;1788;10;15.2;strict;3;3;3;8;0;10;tertiary,track;26.0,3.4,4.1;Orta;30.2;
+4657;Milas;Ekinanbarı;176613;exact;966;77;6.0;strict;4;3;9;3;1;81;residential,track,unclassified;4.6,3.9,18.3;Orta;20.31;
+4682;Milas;Ekindere;176665;exact;192;1;28.0;strict;4;4;4;4;0;1;trunk;32.3,27.7,34.0,35.7;Düşük;19.36;BINA_YOK_TAMPON_ALAN
+4616;Milas;Ekizköy;176531;exact;182;;28.1;strict;2;2;4;3;0;0;secondary;20.8,69.4;Yüksek;40.65;UZUN_CIKIS_69km BINA_YOK_TAMPON_ALAN
+4617;Milas;Ekiztaş;176533;fuzzy;618;1;28.0;strict;1;1;2;1;1;1;tertiary,track;32.2;Çok yüksek;73.59;BINA_YOK_TAMPON_ALAN
+4705;Milas;Emek;60221;exact;5206;55;48.4;strict;10;10;13;35;3;52;residential,service,tertiary,trunk,unclassified;1.7,6.5,52.6,3.5,1.7,16.6,23.5,1.8,2.0,8.5;Düşük;2.87;UZUN_CIKIS_52km
+4610;Milas;Epçe;176519;exact;178;1;28.1;strict;2;2;3;1;0;1;tertiary;13.7,24.1;Orta;39.3;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4683;Milas;Etrenli;176667;exact;123;12;6.4;strict;1;1;7;1;0;12;tertiary,trunk;32.7;Çok yüksek;66.04;
+4681;Milas;Eğridere;176663;exact;128;5;0.9;strict;1;1;5;3;0;5;tertiary;33.5;Çok yüksek;67.26;AZ_CIKIS_COK_YOL KUCUK_ALAN
+4611;Milas;Fesleğen;176521;exact;781;1;28.2;strict;3;3;3;2;1;1;tertiary,track,unclassified;33.6,43.0,35.0;Orta;34.21;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4706;Milas;Firuzpaşa-Gazipaşa;60222;exact;1025;3;0.2;strict;1;1;25;0;0;16;residential,service;3.7;Yüksek;60.07;CIKIS_YOLDAN_FAZLA KUCUK_ALAN OSM_YOL_YOK
+4667;Milas;Gökbel;176633;exact;316;1;28.2;strict;2;2;2;5;2;1;tertiary,track;57.1,43.2;Yüksek;53.99;UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4612;Milas;Gökçeler;176523;fuzzy;285;;28.1;strict;5;5;4;6;3;0;residential,tertiary,track,unclassified;21.5,7.2,13.1,10.1,7.0;Düşük;11.94;BINA_YOK_TAMPON_ALAN
+4684;Milas;Göldere;176669;exact;177;1;28.0;strict;2;2;3;4;0;1;tertiary;33.9,40.3;Yüksek;56.04;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4685;Milas;Gölyaka;176671;exact;251;5;2.0;strict;1;1;2;5;0;5;tertiary;31.0;Çok yüksek;69.51;AZ_CIKIS_COK_YOL
+4584;Milas;Güllük;176467;exact;7312;230;37.3;strict;3;3;4;25;0;239;residential,tertiary;10.8,11.0,13.0;Orta;36.85;
+4707;Milas;Gümüşlük;60224;exact;4675;4;3.7;strict;9;9;21;11;0;36;residential,tertiary;18.5,7.4,2.5,2.4,2.5,34.5,3.7,2.5,24.7;Düşük;3.55;
+4708;Milas;Güneş;60225;exact;1954;13;16.1;strict;10;10;23;19;1;16;residential,secondary,tertiary,trunk,unclassified;26.0,19.8,2.8,2.3,2.9,4.1,3.5,2.8,34.5,2.7;Düşük;4.03;
+4686;Milas;Günlük;176673;exact;128;1;28.0;strict;2;2;3;1;0;1;tertiary;47.5,41.5;Yüksek;50.27;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4668;Milas;Gürceğiz;176635;exact;126;;28.2;strict;2;2;4;2;0;0;secondary,service,tertiary,unclassified;57.4,42.1;Yüksek;54.34;UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4613;Milas;Gürçamlar;176525;exact;410;;28.1;strict;3;3;3;3;0;0;tertiary,unclassified;39.4,40.6,36.3;Orta;35.27;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4709;Milas;Hacı İlyas;60226;exact;4134;34;11.7;strict;10;9;30;14;5;40;residential,service,tertiary,unclassified;35.7,5.6,10.5,19.3,19.0,3.9,4.9,3.8,24.4;Düşük;4.35;
+4710;Milas;Hacıabti;60227;exact;5386;13;13.8;strict;10;10;25;24;0;13;residential,tertiary,trunk,unclassified;5.2,3.6,21.5,2.4,20.7,2.6,2.3,2.7,2.6,37.5;Düşük;3.8;
+4687;Milas;Hacıahmetler;176675;exact;157;;28.0;strict;3;3;7;2;0;0;tertiary,trunk;24.9,46.0,33.3;Orta;27.51;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4614;Milas;Hasanlar;176527;exact;278;;28.1;strict;2;2;3;2;0;0;residential,tertiary,track;22.7,29.8;Yüksek;42.54;BINA_YOK_TAMPON_ALAN
+4711;Milas;Hisarbaşı-Hoca Bedrettin;60229;exact;553;3;0.6;strict;7;7;19;8;0;18;residential,tertiary;22.5,7.4,5.1,4.4,12.4,4.4,4.0;;;KUCUK_ALAN
+4688;Milas;Hisarcık;176677;exact;225;;28.1;strict;2;2;1;3;0;0;residential,tertiary,track;26.1,28.7;Yüksek;45.49;BINA_YOK_TAMPON_ALAN
+4618;Milas;Kafaca;176535;exact;764;3;1.4;strict;1;1;2;3;0;3;residential,tertiary;21.1;Yüksek;64.55;AZ_CIKIS_COK_YOL
+4669;Milas;Kalem;176639;exact;546;;28.2;strict;2;2;2;2;0;0;tertiary;50.9,47.9;Yüksek;54.22;UZUN_CIKIS_50km BINA_YOK_TAMPON_ALAN
+4619;Milas;Kalınağıl;176537;exact;307;;28.1;strict;1;1;3;2;1;0;secondary,tertiary;26.2;Çok yüksek;78.94;BINA_YOK_TAMPON_ALAN
+4689;Milas;Kandak;176679;exact;227;1;28.0;strict;2;2;7;2;0;1;residential,tertiary;30.8,40.6;Yüksek;48.42;UZUN_CIKIS_40km BINA_YOK_TAMPON_ALAN
+4690;Milas;Kapıkırı;176681;exact;264;26;29.0;strict;1;1;1;3;2;25;residential,tertiary;34.2;Çok yüksek;66.27;AZ_CIKIS_COK_YOL
+4620;Milas;Karacaağaç;176539;exact;98;;28.1;strict;2;2;1;3;2;0;residential,tertiary,track;79.5,31.2;Yüksek;41.06;UZUN_CIKIS_79km BINA_YOK_TAMPON_ALAN
+4621;Milas;Karacahisar;176541;exact;600;;28.1;strict;4;4;3;5;0;0;residential,tertiary,track,unclassified;22.8,31.6,22.6,30.9;Orta;20.85;BINA_YOK_TAMPON_ALAN
+4691;Milas;Karahayıt;176683;exact;377;4;2.1;strict;1;1;4;9;1;4;residential,tertiary;33.4;Çok yüksek;78.65;AZ_CIKIS_COK_YOL
+4622;Milas;Karakuyu;176543;exact;226;;28.1;strict;3;3;3;4;0;0;tertiary,track;22.5,34.4,19.5;Orta;27.19;BINA_YOK_TAMPON_ALAN
+4623;Milas;Karapınar;176545;exact;312;2;28.1;strict;3;3;5;2;0;2;tertiary,track,unclassified;15.8,21.2,13.6;Orta;34.67;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4624;Milas;Kargıcak;176547;exact;192;;28.1;strict;3;3;3;2;1;0;secondary,tertiary,track;31.1,39.0,11.1;Orta;37.14;BINA_YOK_TAMPON_ALAN
+4692;Milas;Karşıyaka;176685;exact;203;;28.0;strict;3;3;8;5;0;0;tertiary,trunk,unclassified;29.9,37.6,53.4;Orta;28.8;UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4625;Milas;Kayabaşı;176549;exact;158;;28.1;strict;3;3;2;2;0;0;residential,tertiary,track;29.1,27.4,51.7;Yüksek;41.34;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4693;Milas;Kayabükü;176687;exact;179;82;8.6;strict;2;2;2;2;0;82;tertiary;35.1,36.5;Yüksek;49.03;
+4626;Milas;Kayadere;176551;exact;282;;28.1;strict;2;2;1;1;2;0;tertiary,track;29.5,44.8;Yüksek;54.86;UZUN_CIKIS_44km BINA_YOK_TAMPON_ALAN
+4627;Milas;Kazıklı;176553;exact;681;95;7.9;strict;3;3;5;13;0;95;residential,unclassified;36.4,42.8,40.6;Orta;32.44;UZUN_CIKIS_42km
+4658;Milas;Kemikler;176615;exact;655;1;28.1;strict;1;1;1;1;0;1;residential,tertiary;6.2;Yüksek;64.4;BINA_YOK_TAMPON_ALAN
+4629;Milas;Ketendere;176557;exact;689;1;28.0;strict;2;2;1;2;1;1;tertiary,track;30.2,19.1;Yüksek;40.21;BINA_YOK_TAMPON_ALAN
+4695;Milas;Konak;176691;exact;186;1;28.0;strict;2;2;3;2;0;1;tertiary;35.1,39.1;Yüksek;49.95;BINA_YOK_TAMPON_ALAN
+4636;Milas;Koru;176571;exact;1679;;28.1;strict;3;3;7;4;0;0;residential,tertiary,trunk;4.6,2.9,2.9;;;BINA_YOK_TAMPON_ALAN
+4637;Milas;Korucuk;176573;exact;278;;28.1;strict;2;2;5;2;0;0;residential,tertiary,trunk;13.2,12.9;Yüksek;47.87;BINA_YOK_TAMPON_ALAN
+4671;Milas;Kultak;176643;exact;382;;28.2;strict;2;2;2;4;1;0;tertiary;54.3,56.8;Yüksek;49.35;UZUN_CIKIS_56km BINA_YOK_TAMPON_ALAN
+4696;Milas;Kurudere;176693;exact;137;;28.0;strict;1;1;1;1;1;0;tertiary;30.4;Çok yüksek;78.14;BINA_YOK_TAMPON_ALAN
+4639;Milas;Kuzyaka;176577;exact;538;1;28.1;strict;4;4;5;7;0;1;residential,tertiary,track,unclassified;21.0,19.3,23.9,18.2;Düşük;18.74;BINA_YOK_TAMPON_ALAN
+4638;Milas;Köşk;176575;exact;209;1;28.1;strict;2;2;6;1;0;1;tertiary,trunk;24.0,17.8;Yüksek;41.42;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4640;Milas;Küçükdibekdere;176579;exact;897;1;28.1;strict;2;2;6;2;0;2;tertiary;18.4,27.0;Yüksek;46.55;BINA_YOK_TAMPON_ALAN
+4694;Milas;Kılavuz;176689;exact;135;;28.0;strict;2;2;1;1;5;0;tertiary,track;26.2,36.8;Yüksek;52.92;BINA_YOK_TAMPON_ALAN
+4630;Milas;Kırcağız;176559;exact;1597;1;28.1;strict;4;4;4;6;0;1;residential,secondary,tertiary,track,unclassified;51.4,5.8,25.2,44.2;Düşük;19.05;UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4631;Milas;Kısırlar;176561;exact;548;1;28.1;strict;3;3;5;7;0;1;residential,tertiary,track,unclassified;22.6,21.4,33.9;Orta;26.23;BINA_YOK_TAMPON_ALAN
+4632;Milas;Kıyıkışlacık;176563;exact;2021;3;1.3;strict;3;3;3;6;0;3;residential,tertiary,track,unclassified;40.9,64.6,23.3;Orta;39.54;UZUN_CIKIS_64km
+4633;Milas;Kızılağaç;176565;exact;120;;28.1;strict;2;2;2;2;1;0;residential,tertiary,unclassified;33.1,32.0;Yüksek;53.58;BINA_YOK_TAMPON_ALAN
+4634;Milas;Kızılcakuyu;176567;exact;209;1;28.1;strict;2;2;4;1;1;1;tertiary,track;19.7,44.0;Yüksek;42.83;UZUN_CIKIS_44km BINA_YOK_TAMPON_ALAN
+4635;Milas;Kızılcayıkık;176569;exact;625;1;28.1;strict;4;4;6;5;3;1;residential,tertiary,track;22.8,38.9,7.5,73.2;Düşük;17.37;UZUN_CIKIS_73km BINA_YOK_TAMPON_ALAN
+4641;Milas;Menteş;176581;exact;1147;1;28.1;strict;3;2;2;4;0;1;residential,tertiary,track;3.7,3.1;Yüksek;48.59;BINA_YOK_TAMPON_ALAN
+4659;Milas;Meşelik;176617;exact;2968;1;28.1;strict;4;4;16;17;3;1;residential,secondary,tertiary,track;5.5,4.2,6.4,16.2;Düşük;13.4;BINA_YOK_TAMPON_ALAN
+4697;Milas;Narhisar;176695;exact;267;;28.0;strict;2;2;3;5;3;0;residential,tertiary;43.7,37.9;Yüksek;54.51;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4642;Milas;Olukbaşı;176583;exact;111;;28.0;strict;2;2;2;2;1;0;tertiary;35.0,21.9;Yüksek;49.87;BINA_YOK_TAMPON_ALAN
+4643;Milas;Ortaköy;176585;exact;716;3;0.9;strict;3;3;4;4;0;3;residential,tertiary;23.5,35.8,41.5;Düşük;17.46;UZUN_CIKIS_41km KUCUK_ALAN
+4644;Milas;Ovakışlacık;176587;exact;889;;28.1;strict;3;3;3;2;0;0;tertiary,track;23.2,18.9,36.4;Orta;26.69;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4672;Milas;Pinar;176645;fuzzy;488;;28.2;strict;3;3;4;1;0;0;tertiary,unclassified;65.0,41.6,52.2;Yüksek;40.97;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4645;Milas;Pınararası;176589;exact;195;;28.1;strict;1;1;2;2;0;0;residential,tertiary;29.2;Çok yüksek;76.58;BINA_YOK_TAMPON_ALAN
+4698;Milas;Pınarcık;176697;exact;650;;28.0;strict;4;4;6;8;0;0;trunk;47.4,39.2,22.6,20.8;Orta;24.64;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4699;Milas;Sakarkaya;176699;exact;1437;2;28.0;strict;2;2;4;8;0;2;residential,tertiary;47.6,42.6;Yüksek;62.47;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4646;Milas;Sarıkaya;176591;exact;263;2;28.0;strict;1;1;1;1;2;2;tertiary;16.3;Çok yüksek;74.72;BINA_YOK_TAMPON_ALAN
+4647;Milas;Savran;176593;exact;374;;28.1;strict;3;3;5;3;0;0;residential,tertiary,unclassified;22.2,6.5,7.0;Orta;22.31;BINA_YOK_TAMPON_ALAN
+4673;Milas;Sek;176647;fuzzy;48;;28.2;strict;1;1;8;0;0;0;tertiary,track,unclassified;31.2;Çok yüksek;70.51;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN OSM_YOL_YOK
+4586;Milas;Selimiye;176471;exact;4869;5;6.6;strict;6;6;11;14;1;5;residential,service,tertiary,trunk;40.5,57.8,16.5,23.6,31.8,105.0;Düşük;10.1;UZUN_CIKIS_105km
+4648;Milas;Söğütçük;176595;exact;376;;28.1;strict;3;3;3;5;0;0;residential,tertiary;22.9,26.6,27.3;Orta;25.97;BINA_YOK_TAMPON_ALAN
+4891;Milas;Sımat;;unmatched;;;28.0;strict;2;2;3;0;3;0;tertiary,track;15.7,43.4;Yüksek;49.23;YALNIZ_TALI_YOL UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4649;Milas;Tuzabat;176597;exact;400;;28.1;strict;4;4;4;11;0;0;tertiary,track,trunk;24.8,9.0,14.8,8.6;Orta;24.98;BINA_YOK_TAMPON_ALAN
+4674;Milas;Türkevleri;176649;exact;785;4;0.4;strict;2;2;3;3;0;4;tertiary;40.4,56.2;Yüksek;45.77;UZUN_CIKIS_56km KUCUK_ALAN
+4650;Milas;Ulaş;176599;exact;204;;28.1;strict;1;1;2;1;0;0;secondary,tertiary;20.1;Çok yüksek;65.75;BINA_YOK_TAMPON_ALAN
+4651;Milas;Yaka;176601;exact;321;1;28.1;strict;4;4;2;1;3;1;residential,tertiary,track,unclassified;4.9,12.6,12.3,9.0;Düşük;19.07;BINA_YOK_TAMPON_ALAN
+4652;Milas;Yaşyer;176603;exact;330;1;28.1;strict;5;5;4;5;2;1;residential,tertiary,track,unclassified;29.6,10.7,5.5,15.5,9.5;Düşük;5.64;BINA_YOK_TAMPON_ALAN
+4675;Milas;Yoğunoluk;176651;exact;234;;28.1;none;;;;1;0;0;;;;;DEGERLENDIRILEMEDI GUVENLI_BOLGE_NONE BINA_YOK_TAMPON_ALAN
+4653;Milas;Yusufca;176605;exact;132;;28.1;strict;2;2;2;1;0;0;residential,tertiary,track;18.3,28.8;Yüksek;57.41;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4664;Milas;Çakıralan;176627;exact;150;;28.2;strict;2;2;5;1;0;0;tertiary;65.4,35.0;Yüksek;52.09;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4599;Milas;Çallı;176497;exact;388;1;28.0;strict;3;3;3;1;0;1;tertiary;43.6,36.7,35.5;Orta;25.06;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4600;Milas;Çamköy;176499;exact;711;;28.1;strict;4;4;5;4;0;0;residential,secondary,tertiary,track;39.2,22.0,25.6,23.7;Düşük;17.65;BINA_YOK_TAMPON_ALAN
+4601;Milas;Çamlıbelen;176501;exact;122;;28.1;strict;1;1;1;1;0;0;residential,tertiary;30.0;Çok yüksek;66.13;BINA_YOK_TAMPON_ALAN
+4665;Milas;Çamlıca;176629;exact;219;;28.2;strict;2;2;3;1;0;0;tertiary,unclassified;47.0,59.6;Yüksek;52.29;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_59km BINA_YOK_TAMPON_ALAN
+4602;Milas;Çamlıyurt;176503;exact;231;;28.0;strict;3;3;5;3;0;0;residential,tertiary;37.2,38.4,20.2;Orta;22.52;BINA_YOK_TAMPON_ALAN
+4603;Milas;Çamovalı;176505;exact;702;5;0.4;strict;1;1;3;4;0;16;residential,track;12.9;Çok yüksek;71.36;AZ_CIKIS_COK_YOL KUCUK_ALAN
+4677;Milas;Çandır;176655;exact;238;1;28.0;strict;2;2;3;2;0;1;residential,tertiary;27.9,26.3;Yüksek;42.25;BINA_YOK_TAMPON_ALAN
+4605;Milas;Çiftlik;176509;exact;471;;28.1;strict;3;3;4;3;0;0;residential,tertiary;21.8,41.2,23.4;Orta;35.15;UZUN_CIKIS_41km BINA_YOK_TAMPON_ALAN
+4606;Milas;Çomakdağkızılağaç;176511;exact;745;1;28.0;strict;2;2;2;7;1;1;tertiary;54.5,28.0;Yüksek;46.1;UZUN_CIKIS_54km BINA_YOK_TAMPON_ALAN
+4678;Milas;Çukur;176657;exact;463;1;28.0;strict;2;2;2;5;0;1;tertiary,unclassified;28.6,45.3;Yüksek;48.72;UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN
+4670;Milas;Çökertme;176641;exact;428;1;28.2;strict;3;3;3;2;0;1;residential,tertiary,track;52.5,51.2,57.7;Yüksek;44.87;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4604;Milas;Çınarlı;176507;exact;177;1;28.0;strict;3;3;6;3;0;1;tertiary;24.6,58.1,13.0;Orta;25.76;UZUN_CIKIS_58km BINA_YOK_TAMPON_ALAN
+4585;Milas;Ören;176469;exact;3834;36;8.0;relaxed;3;3;7;7;0;36;residential,tertiary,track;40.5,50.4,69.7;Yüksek;43.61;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_69km
+4922;Milas;İlamet;;unmatched;;1;28.0;strict;3;3;5;2;2;1;secondary,tertiary,track;14.8,43.5,37.4;Orta;36.07;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4712;Milas;İsmet Paşa;60231;exact;10983;6;11.8;strict;10;9;18;9;1;6;residential,secondary,tertiary;3.1,5.0,5.6,24.5,36.9,3.0,19.8,9.9,18.6;Düşük;3.97;
+4615;Milas;İçme;176529;exact;451;2;28.1;strict;3;3;3;4;0;2;residential,tertiary;9.0,19.8,9.2;Orta;22.2;BINA_YOK_TAMPON_ALAN
+4700;Milas;Şenköy;176701;exact;236;;28.0;strict;1;1;1;1;0;0;tertiary;35.8;Çok yüksek;79.56;BINA_YOK_TAMPON_ALAN
+4713;Milas;Şevketiye;60232;exact;3665;17;11.8;strict;10;9;29;14;0;19;residential,tertiary,trunk,unclassified;4.1,19.8,3.5,3.0,4.7,11.6,24.7,39.7,23.5;Düşük;3.97;
+4715;Ortaca;Akıncı;176705;exact;741;1;28.3;relaxed;3;3;6;5;0;1;tertiary,track;15.5,14.1,7.5;Orta;33.51;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4729;Ortaca;Arıkbaşı;60250;exact;2192;110;52.4;relaxed;5;5;12;22;0;113;residential,tertiary;57.6,25.1,20.7,11.4,19.6;Düşük;11.98;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_57km
+4730;Ortaca;Atatürk;60251;exact;4686;396;54.9;relaxed;5;5;10;33;0;469;residential,tertiary,trunk;14.5,22.9,55.5,23.9,11.5;Düşük;12;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_55km
+4731;Ortaca;Bahçelievler;60252;exact;3980;440;68.6;relaxed;9;9;14;30;0;453;residential,secondary,tertiary,trunk;2.7,4.8,15.5,3.1,9.4,16.4,6.5,18.5,56.8;Düşük;7.15;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_56km
+4732;Ortaca;Beşköprü;60253;exact;3260;270;53.1;relaxed;5;5;15;43;0;339;residential,secondary,tertiary;26.4,56.3,21.7,10.9,20.7;Düşük;9.8;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_56km
+4733;Ortaca;Cumhuriyet;60254;exact;6677;328;65.1;relaxed;5;5;11;36;0;335;residential,secondary;26.7,15.3,55.7,12.9,24.0;Düşük;9.65;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_55km
+4735;Ortaca;Dalaklı;60256;exact;991;20;31.8;relaxed;4;4;12;10;0;20;residential,tertiary;4.0,3.8,18.6,10.6;Orta;22.69;GUVENLI_BOLGE_RELAXED
+4714;Ortaca;Dalyan;176703;exact;6108;412;69.4;relaxed;6;6;12;33;0;418;residential,secondary,tertiary;29.2,20.5,10.3,15.3,23.3,11.0;Düşük;14.79;GUVENLI_BOLGE_RELAXED
+4716;Ortaca;Dereköy;176707;exact;420;3;1.1;relaxed;1;1;6;2;0;5;residential,tertiary;5.7;Çok yüksek;78.4;GUVENLI_BOLGE_RELAXED
+4736;Ortaca;Dikmekavak;60257;exact;1410;10;16.1;relaxed;3;3;10;3;0;10;residential,tertiary;7.2,17.6,4.6;Orta;31.72;GUVENLI_BOLGE_RELAXED
+4740;Ortaca;Ekşiliyurt;99557;exact;2745;126;55.3;relaxed;5;5;7;7;0;165;residential,tertiary;2.8,18.7,6.5,2.3,16.4;Düşük;9.38;GUVENLI_BOLGE_RELAXED
+4717;Ortaca;Eskiköy;176709;exact;1598;11;32.0;relaxed;3;3;5;4;1;10;residential,tertiary;7.0,17.7,19.1;Orta;33.23;GUVENLI_BOLGE_RELAXED
+4718;Ortaca;Fevziye;176711;exact;1094;;28.3;relaxed;3;3;7;9;0;0;tertiary,unclassified;3.6,38.0,17.7;Orta;23.59;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4719;Ortaca;Gökbel;176713;exact;518;1;28.3;relaxed;4;4;8;3;1;1;residential,tertiary,track,unclassified;19.0,24.6,23.1,22.7;Orta;22.79;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4720;Ortaca;Gölbaşı;176715;exact;920;140;66.8;relaxed;8;8;13;16;5;117;residential,secondary,track;1.9,5.6,28.8,2.0,2.0,31.4,65.4,23.2;Düşük;6.66;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_65km
+4721;Ortaca;Güzelyurt;176717;exact;1664;2;28.3;relaxed;5;5;6;5;3;2;residential,service,tertiary,unclassified;12.4,5.4,15.9,38.0,26.5;Düşük;11.59;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4737;Ortaca;Karaburun;60258;exact;4337;224;74.5;relaxed;10;10;11;12;8;208;residential,service,tertiary,track;2.3,29.6,31.3,2.7,58.4,26.4,2.5,2.7,3.9,15.2;Düşük;6.81;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_58km
+4722;Ortaca;Karadonlar;176719;exact;295;2;28.3;relaxed;3;3;8;6;0;2;tertiary,track;8.7,9.5,21.4;Orta;34.47;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4723;Ortaca;Kemaliye;176721;exact;1292;7;17.8;relaxed;5;5;9;5;0;24;residential,secondary,tertiary;3.7,5.6,14.1,5.0,18.5;Düşük;12.81;GUVENLI_BOLGE_RELAXED
+4724;Ortaca;Mergenli;176723;exact;787;48;21.8;relaxed;4;4;3;1;5;48;tertiary,track,unclassified;23.2,13.1,15.9,23.4;Orta;29.63;GUVENLI_BOLGE_RELAXED
+4725;Ortaca;Okçular;176725;exact;1815;9;24.9;relaxed;5;5;9;8;0;6;residential,secondary,track,unclassified;33.2,6.1,14.1,8.1,24.6;Düşük;18.18;GUVENLI_BOLGE_RELAXED
+4726;Ortaca;Sarıgerme;176727;exact;769;47;10.7;relaxed;2;2;2;13;0;47;residential,tertiary;15.0,40.9;Yüksek;47.65;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_40km
+4727;Ortaca;Tepearası;176729;exact;431;2;28.2;relaxed;2;2;7;2;3;2;residential,tertiary;14.6,7.6;Yüksek;51.64;GUVENLI_BOLGE_RELAXED BINA_YOK_TAMPON_ALAN
+4738;Ortaca;Terzialiler;60259;exact;5191;236;52.7;relaxed;5;5;12;39;1;359;residential,secondary,tertiary,trunk;16.8,22.0,56.9,11.1,24.9;Düşük;11.87;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_56km
+4739;Ortaca;Yerbelen;60260;exact;1210;33;56.7;relaxed;7;7;12;16;1;30;residential,tertiary,trunk,unclassified;11.1,1.9,11.8,14.8,2.3,2.4,9.3;Düşük;9.53;GUVENLI_BOLGE_RELAXED
+4728;Ortaca;Yeşilyurt;176731;exact;523;14;21.5;relaxed;4;4;9;5;1;14;residential,tertiary,unclassified;7.2,18.5,7.5,9.8;Orta;26.8;GUVENLI_BOLGE_RELAXED
+4734;Ortaca;Çaylı;60255;exact;3050;210;68.8;relaxed;5;5;12;28;0;197;residential,trunk;38.4,20.2,18.9,54.8,20.7;Düşük;14.69;GUVENLI_BOLGE_RELAXED UZUN_CIKIS_54km
+4774;Seydikemer;Alaçat;176155;exact;937;90;13.3;strict;5;4;4;5;4;90;residential,service,tertiary,track;45.0,55.9,29.9,47.2;Orta;22.92;UZUN_CIKIS_55km
+4775;Seydikemer;Arifler;176157;exact;192;60;42.8;strict;4;4;10;4;0;51;residential,tertiary,track,trunk,unclassified;37.4,26.2,52.7,41.0;Orta;25.05;UZUN_CIKIS_52km
+4920;Seydikemer;Armutağacı;;unmatched;;;28.3;strict;2;2;2;1;1;0;unclassified;34.6,49.4;Yüksek;47.59;UZUN_CIKIS_49km BINA_YOK_TAMPON_ALAN
+4746;Seydikemer;Arsaköy;176099;exact;1419;;28.4;strict;4;4;7;3;0;0;residential,tertiary,unclassified;44.1,53.3,55.8,36.5;Orta;24.45;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_55km BINA_YOK_TAMPON_ALAN
+4919;Seydikemer;Asarcık;;unmatched;;;28.4;strict;1;1;0;0;3;0;track;43.6;Çok yüksek;72.75;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4747;Seydikemer;Atlıdere;176101;exact;789;38;5.4;strict;3;3;4;1;0;38;residential,tertiary,track;63.7,47.8,54.9;Orta;36;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_63km
+4749;Seydikemer;Bayırköy;176105;exact;744;32;37.2;strict;3;3;4;2;0;32;primary,tertiary,track,unclassified;23.6,34.9,32.1;Orta;32.74;CIKIS_YOLDAN_FAZLA
+4748;Seydikemer;Bağlıağaç;176103;exact;902;1;28.4;strict;3;3;7;5;2;1;tertiary,track;50.5,46.9,75.8;Orta;37.36;UZUN_CIKIS_75km BINA_YOK_TAMPON_ALAN
+4788;Seydikemer;Bekçiler;176183;exact;996;15;26.9;strict;5;5;7;8;0;18;tertiary,trunk;11.6,12.9,7.7,3.7,3.4;Düşük;1.61;
+4892;Seydikemer;Belceğiz;;unmatched;;3;0.3;strict;1;1;2;0;0;3;track,unclassified;23.4;Çok yüksek;69.67;CIKIS_YOLDAN_FAZLA KUCUK_ALAN OSM_YOL_YOK
+4802;Seydikemer;Belen;60159;exact;1016;127;18.1;strict;6;6;6;18;0;182;residential,secondary,tertiary,unclassified;65.9,42.5,31.8,42.2,41.2,51.6;Düşük;10.47;UZUN_CIKIS_65km
+4789;Seydikemer;Boğalar;176185;exact;384;139;30.8;strict;3;3;3;11;1;137;residential,tertiary,track;4.3,11.0,2.4;Düşük;18.34;
+4776;Seydikemer;Boğaziçi;176159;exact;543;14;2.3;strict;2;2;2;2;1;14;tertiary,unclassified;23.8,36.0;Yüksek;44.49;
+4790;Seydikemer;Ceylan;176187;exact;1357;1;28.3;strict;3;3;2;1;1;1;tertiary,track;4.4,5.3,2.9;Orta;20.37;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4803;Seydikemer;Cumhuriyet;60160;exact;4200;60;22.9;strict;6;6;12;22;0;80;residential,secondary,tertiary;75.5,44.5,42.2,31.2,45.7,41.7;Düşük;11.29;UZUN_CIKIS_75km
+4780;Seydikemer;Demirler;176167;exact;571;;28.4;strict;5;4;7;4;0;0;residential,service,tertiary,track,unclassified;37.2,46.1,22.7,43.9;Düşük;18.77;UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4918;Seydikemer;Dereboğazı;;unmatched;;;28.4;strict;1;1;6;1;1;0;residential,tertiary;18.9;Yüksek;61.11;BINA_YOK_TAMPON_ALAN
+4755;Seydikemer;Dereköy;176117;exact;747;;28.3;strict;4;4;0;0;6;0;track;75.0,47.9,41.3,67.7;Orta;23.32;YALNIZ_TALI_YOL UZUN_CIKIS_75km BINA_YOK_TAMPON_ALAN
+4781;Seydikemer;Dodurga;176169;exact;454;;28.4;strict;3;3;3;2;1;0;tertiary,unclassified;60.9,30.3,25.8;Orta;31.59;UZUN_CIKIS_60km BINA_YOK_TAMPON_ALAN
+4798;Seydikemer;Dont;197715;exact;372;1;28.2;strict;4;4;7;8;0;1;residential,unclassified;8.9,7.7,7.6,6.5;Düşük;13.98;BINA_YOK_TAMPON_ALAN
+4793;Seydikemer;Doğanlar;176193;exact;390;6;35.8;strict;2;2;10;3;0;7;tertiary;2.3,11.8;Orta;30.25;
+4756;Seydikemer;Döğer;176119;exact;1139;5;1.3;strict;3;3;6;1;0;5;tertiary,unclassified;52.5,58.4,62.1;Orta;28.45;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_62km
+4742;Seydikemer;Eşen;176091;exact;4511;2;28.4;strict;8;7;9;11;0;2;residential,tertiary,unclassified;39.9,30.1,22.0,63.1,24.7,68.7,28.2;Düşük;10.84;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4804;Seydikemer;Gerişburnu;60161;exact;2902;1;28.3;strict;7;6;14;18;0;1;residential,tertiary,trunk,unclassified;44.8,58.4,44.3,46.2,73.0,40.3;Düşük;10.59;UZUN_CIKIS_73km BINA_YOK_TAMPON_ALAN
+4757;Seydikemer;Girmeler;176121;exact;1093;2;28.3;strict;4;4;2;6;0;2;residential,tertiary;65.1,64.5,56.8,75.2;Orta;25.99;UZUN_CIKIS_75km BINA_YOK_TAMPON_ALAN
+4782;Seydikemer;Gölbent;176171;exact;1356;;28.4;strict;4;4;9;4;0;0;tertiary,trunk,unclassified;21.7,16.3,53.2,14.6;Düşük;19.36;UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4758;Seydikemer;Güneşli;176123;exact;1480;3;2.3;strict;4;4;5;1;0;3;residential,tertiary,unclassified;50.8,59.9,66.8,61.3;Düşük;18.17;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_66km
+4897;Seydikemer;Gırdev Yaylası;;unmatched;;;28.3;strict;3;3;0;0;3;0;track;28.6,22.4,34.8;;;YALNIZ_TALI_YOL BINA_YOK_TAMPON_ALAN
+4759;Seydikemer;Hacıosmanlar;176125;exact;321;50;23.8;strict;3;3;6;3;1;55;tertiary,track;30.7,44.2,62.0;Orta;36.58;UZUN_CIKIS_62km
+4924;Seydikemer;Ilgın Yaylası;;unmatched;;;28.2;none;;;;0;0;0;;;;;DEGERLENDIRILEMEDI GUVENLI_BOLGE_NONE BINA_YOK_TAMPON_ALAN OSM_YOL_YOK
+4784;Seydikemer;Kabaağaç;176175;exact;811;70;31.9;strict;4;4;3;4;3;70;residential,tertiary,track;60.7,41.8,45.0,34.3;Orta;23.26;UZUN_CIKIS_60km
+4925;Seydikemer;Kabalı Yaylası;;unmatched;;;28.2;strict;2;2;3;4;0;0;secondary;30.2,3.2;;;BINA_YOK_TAMPON_ALAN
+4741;Seydikemer;Kadıköy;176089;exact;1705;2;28.4;strict;6;6;4;7;1;2;residential,tertiary,track,unclassified;63.1,50.7,35.8,28.2,57.1,67.4;Düşük;13.17;UZUN_CIKIS_67km BINA_YOK_TAMPON_ALAN
+4743;Seydikemer;Karadere;176093;exact;3001;1;28.4;strict;4;4;6;2;2;1;service,tertiary,unclassified;12.8,11.8,19.9,67.0;Düşük;15.4;UZUN_CIKIS_67km BINA_YOK_TAMPON_ALAN
+4926;Seydikemer;Karahasantaşı Yaylası;;unmatched;;;28.2;strict;1;1;1;1;0;0;tertiary;3.3;Yüksek;52.7;BINA_YOK_TAMPON_ALAN
+4785;Seydikemer;Karaköy;176177;exact;1059;24;24.1;strict;5;5;12;4;4;23;service,tertiary,unclassified;8.9,5.1,95.7,32.8,14.6;Düşük;12.77;UZUN_CIKIS_95km
+4794;Seydikemer;Kayabaşı;176195;exact;263;126;40.9;strict;4;4;2;3;4;127;residential,tertiary,track,unclassified;4.6,17.4,9.2,9.9;Düşük;8.8;
+4760;Seydikemer;Kayacık;176127;exact;932;115;36.4;strict;5;5;2;4;2;115;residential,tertiary,track;84.0,43.6,61.3,56.4,42.4;Düşük;15.93;UZUN_CIKIS_84km
+4761;Seydikemer;Kayadibi;176129;exact;994;;28.4;strict;2;2;6;1;1;0;tertiary,track;41.5,61.7;Yüksek;60.88;UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4763;Seydikemer;Korubükü;176133;exact;841;;28.4;strict;5;5;9;6;0;0;track,unclassified;89.0,46.6,54.0,18.4,23.5;Düşük;14.83;UZUN_CIKIS_89km BINA_YOK_TAMPON_ALAN
+4744;Seydikemer;Kumluova;176095;exact;2493;1;28.4;strict;5;5;14;3;1;1;residential,tertiary,unclassified;6.5,95.6,17.6,39.8,8.0;Düşük;10.25;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_95km BINA_YOK_TAMPON_ALAN
+4762;Seydikemer;Kıncılar;176131;exact;1124;;28.3;strict;6;5;10;2;4;0;residential,tertiary,track,unclassified;56.2,78.0,59.0,45.9,66.4;Düşük;13.07;UZUN_CIKIS_78km BINA_YOK_TAMPON_ALAN
+4795;Seydikemer;Kınık;176197;exact;398;208;59.6;strict;4;4;5;12;1;185;primary,residential,tertiary,track;65.5,5.6,7.8,5.4;Düşük;9.43;UZUN_CIKIS_65km
+4805;Seydikemer;Menekşe;60162;exact;2143;36;8.0;strict;8;8;14;9;0;143;residential,secondary,tertiary;51.3,55.7,43.5,36.1,66.9,29.0,30.6,42.7;Düşük;7.58;UZUN_CIKIS_66km
+4786;Seydikemer;Minare;176179;exact;199;1;28.4;strict;4;4;5;4;1;1;residential,tertiary,track,unclassified;61.7,26.2,57.6,32.9;Orta;30.34;UZUN_CIKIS_61km BINA_YOK_TAMPON_ALAN
+4896;Seydikemer;Mundarağaç Yaylası;;unmatched;;1;28.2;strict;2;2;2;2;0;1;residential,secondary,tertiary;29.1,5.7;Orta;32.97;BINA_YOK_TAMPON_ALAN
+4764;Seydikemer;Ortaköy;176135;exact;1419;1;28.3;strict;4;4;5;4;0;1;residential,tertiary,unclassified;71.3,41.7,37.1,70.6;Orta;20.54;UZUN_CIKIS_71km BINA_YOK_TAMPON_ALAN
+4766;Seydikemer;Paşalı;176139;exact;555;34;15.1;strict;3;3;4;3;0;36;residential,tertiary;39.1,48.1,92.4;Orta;32.68;UZUN_CIKIS_92km
+4917;Seydikemer;Pınarcık;;unmatched;;6;10.4;strict;1;1;1;1;3;7;unclassified;17.9;Çok yüksek;72.74;
+4767;Seydikemer;Sahilceylan;176141;exact;894;20;5.8;strict;3;3;3;3;1;20;residential,tertiary,track,unclassified;45.0,31.7,57.9;Orta;38.49;UZUN_CIKIS_57km
+4768;Seydikemer;Sarıyer;176143;exact;258;37;32.7;strict;1;1;6;5;1;38;tertiary;45.4;Çok yüksek;73.24;AZ_CIKIS_COK_YOL UZUN_CIKIS_45km
+4927;Seydikemer;Sarıçamboğazı Yaylası;;unmatched;;;28.2;strict;1;1;2;3;0;0;secondary,unclassified;3.0;Yüksek;51.06;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4745;Seydikemer;Seki;176097;exact;979;141;31.6;strict;7;6;7;24;0;145;residential,secondary,tertiary,unclassified;12.8,10.6,10.9,2.6,11.4,2.2;Düşük;4.48;
+4769;Seydikemer;Seydiler;176145;exact;722;1;28.3;strict;3;3;5;2;2;1;residential,tertiary,track;44.7,55.8,63.8;Orta;31.71;UZUN_CIKIS_63km BINA_YOK_TAMPON_ALAN
+4770;Seydikemer;Söğütlüdere;176147;exact;548;60;48.7;strict;3;3;4;5;0;59;residential,tertiary,unclassified;53.5,45.4,48.9;Yüksek;40.06;UZUN_CIKIS_53km
+4796;Seydikemer;Temel;176199;exact;416;;28.3;strict;5;5;5;5;2;0;tertiary,track,unclassified;4.6,26.6,38.6,2.7,5.0;Düşük;5.65;BINA_YOK_TAMPON_ALAN
+4916;Seydikemer;Ulualan;;unmatched;;;28.3;strict;3;3;3;1;3;0;tertiary,track;86.7,43.6,41.6;Orta;35.6;UZUN_CIKIS_86km BINA_YOK_TAMPON_ALAN
+4771;Seydikemer;Uğurlu;176149;exact;651;1;28.3;strict;7;7;15;11;2;1;residential,service,tertiary,track,trunk,unclassified;77.6,48.1,25.9,34.2,63.0,25.7,40.2;Düşük;8.67;UZUN_CIKIS_77km BINA_YOK_TAMPON_ALAN
+4787;Seydikemer;Yakabağ;176181;exact;532;104;48.4;strict;4;4;3;5;2;101;residential,tertiary,track,trunk,unclassified;36.5,50.3,31.8,22.2;Orta;23.01;UZUN_CIKIS_50km
+4772;Seydikemer;Yakaköy;176151;exact;1744;43;12.4;strict;4;4;4;4;0;53;residential,tertiary,track,unclassified;55.9,41.0,57.9,43.8;Orta;23.85;UZUN_CIKIS_57km
+4799;Seydikemer;Yayla Eldirek;197717;exact;356;1;28.2;strict;2;2;3;2;0;1;residential,tertiary;10.3,6.5;Orta;36.59;BINA_YOK_TAMPON_ALAN
+4801;Seydikemer;Yayla Gökben;198283;exact;251;;28.2;strict;1;1;1;5;2;0;residential,track,unclassified;4.3;Yüksek;59.72;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4800;Seydikemer;Yayla Karaçulha;197719;exact;746;;28.2;strict;2;2;2;9;0;0;secondary,tertiary;3.2,5.3;Orta;32.51;BINA_YOK_TAMPON_ALAN
+4797;Seydikemer;Yaylapatlangıç;176201;exact;441;1;28.2;strict;4;4;4;4;1;1;residential,tertiary;13.9,3.9,20.0,5.3;Düşük;9.61;BINA_YOK_TAMPON_ALAN
+4773;Seydikemer;Zorlar;176153;exact;1792;3;1.3;strict;2;2;7;3;0;3;unclassified;53.1,35.3;Yüksek;51.96;UZUN_CIKIS_53km
+4928;Seydikemer;Çalkayık Yaylası;;unmatched;;;28.2;strict;1;1;2;0;0;0;secondary,unclassified;3.3;Yüksek;51.1;CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN OSM_YOL_YOK
+4791;Seydikemer;Çaltılar;176189;exact;361;2;28.2;strict;1;1;5;5;0;2;tertiary,unclassified;2.3;Yüksek;58.89;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4777;Seydikemer;Çaltıözü;176161;exact;840;2;28.4;strict;6;5;6;3;3;2;residential,track,trunk,unclassified;37.5,37.1,57.2,43.1,41.9;Düşük;12.26;UZUN_CIKIS_57km BINA_YOK_TAMPON_ALAN
+4750;Seydikemer;Çamurköy;176107;exact;785;1;28.4;strict;3;3;6;1;1;1;tertiary,track,unclassified;55.9,68.3,55.2;Orta;26.05;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4751;Seydikemer;Çatak;176109;exact;416;46;41.2;strict;3;3;4;0;3;52;tertiary,track;46.3,80.3,56.1;Orta;36.28;YALNIZ_TALI_YOL UZUN_CIKIS_80km
+4752;Seydikemer;Çayan;176111;exact;406;91;55.0;strict;2;2;2;3;2;77;residential,tertiary;41.0,65.1;Yüksek;47.05;UZUN_CIKIS_65km
+4778;Seydikemer;Çaykenarı;176163;exact;1111;1;28.4;strict;3;3;4;3;0;1;residential,track,unclassified;32.4,51.1,53.6;Orta;31.3;UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4792;Seydikemer;Çobanisa;176191;exact;330;;28.2;strict;1;1;1;5;1;0;tertiary;5.8;Yüksek;61.4;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4753;Seydikemer;Çobanlar;176113;exact;971;1;28.3;strict;2;2;5;4;0;1;residential,tertiary;50.2,70.7;Yüksek;51.15;UZUN_CIKIS_70km BINA_YOK_TAMPON_ALAN
+4779;Seydikemer;Çukurincir;176165;exact;684;27;8.5;strict;4;4;7;6;1;27;residential,tertiary,trunk,unclassified;7.5,54.1,13.1,18.6;Orta;23.61;UZUN_CIKIS_54km
+4754;Seydikemer;Çökek;176115;exact;262;44;35.9;strict;1;1;4;2;1;43;unclassified;42.6;Çok yüksek;79.54;UZUN_CIKIS_42km
+4765;Seydikemer;Ören;176137;exact;1631;118;47.9;strict;5;5;5;8;3;116;residential,tertiary,track,unclassified;59.8,31.6,53.7,52.5,42.9;Düşük;12.35;UZUN_CIKIS_59km
+4783;Seydikemer;İzzettinköy;176173;fuzzy;769;;28.4;strict;3;3;5;6;1;0;tertiary,track,unclassified;23.2,84.0,31.2;Orta;29.57;UZUN_CIKIS_84km BINA_YOK_TAMPON_ALAN
+4806;Ula;Akyaka;176733;exact;3116;11;24.4;strict;4;4;9;22;0;30;residential,tertiary,track,unclassified;51.2,48.0,26.4,39.2;Orta;28.47;UZUN_CIKIS_51km
+4808;Ula;Akçapınar;176737;exact;617;302;47.1;strict;6;6;10;7;8;276;residential,service,tertiary,track,trunk,unclassified;26.2,50.3,24.9,58.5,33.2,56.1;Düşük;7.75;UZUN_CIKIS_58km
+4832;Ula;Alparslan;60264;exact;2044;5;2.5;strict;6;6;6;6;0;11;residential,service,tertiary;19.8,53.5,34.5,17.1,13.0,18.9;Düşük;13.82;UZUN_CIKIS_53km
+4810;Ula;Armutcuk;176741;fuzzy;181;;28.1;strict;1;1;2;1;0;0;residential,secondary,track;21.3;Çok yüksek;83.5;BINA_YOK_TAMPON_ALAN
+4809;Ula;Arıcılar;176739;exact;125;;28.2;strict;1;1;3;2;0;0;residential,tertiary,unclassified;48.6;Çok yüksek;67.95;UZUN_CIKIS_48km BINA_YOK_TAMPON_ALAN
+4811;Ula;Ataköy;176743;exact;751;1;28.2;strict;4;4;11;4;0;1;residential,tertiary,trunk;33.9,60.5,47.5,43.6;Orta;24.33;UZUN_CIKIS_60km BINA_YOK_TAMPON_ALAN
+4833;Ula;Ayazkıyı;60265;exact;1278;;28.2;strict;5;5;4;7;0;0;residential,service;22.1,14.4,36.3,18.5,12.5;Düşük;12.37;BINA_YOK_TAMPON_ALAN
+4834;Ula;Demirtaş;60266;exact;2150;;28.2;strict;6;6;5;10;3;0;residential,secondary,tertiary;20.1,52.6,34.3,21.1,16.8,14.9;Düşük;14.81;UZUN_CIKIS_52km BINA_YOK_TAMPON_ALAN
+4815;Ula;Elmalı;176751;exact;319;;28.2;strict;3;3;5;2;0;0;tertiary,track;37.9,44.1,47.0;Orta;32.71;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4816;Ula;Esentepe;176753;exact;557;;28.2;strict;3;3;8;2;0;0;tertiary,trunk,unclassified;53.9,47.4,49.4;Orta;33.51;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_53km BINA_YOK_TAMPON_ALAN
+4807;Ula;Gökova;176735;exact;2206;1;28.2;strict;4;4;14;11;0;1;residential,tertiary,unclassified;54.0,44.4,31.3,24.8;Orta;26.94;UZUN_CIKIS_54km BINA_YOK_TAMPON_ALAN
+4817;Ula;Gökçe;176755;exact;1159;289;48.1;strict;5;5;8;10;2;275;tertiary,track,trunk;47.0,23.2,66.5,54.8,34.4;Düşük;15.81;UZUN_CIKIS_66km
+4818;Ula;Gölcük;176757;exact;729;1;28.1;strict;3;3;7;3;0;1;residential,secondary,tertiary,trunk;55.1,23.3,24.4;Orta;33.44;UZUN_CIKIS_55km BINA_YOK_TAMPON_ALAN
+4819;Ula;Karabörtlen;176759;exact;1697;30;4.5;strict;3;3;7;7;0;39;residential,secondary,tertiary;33.0,64.9,44.6;Yüksek;40.65;UZUN_CIKIS_64km
+4820;Ula;Kavakçalı;176761;exact;318;1;28.2;strict;2;2;2;3;0;1;tertiary;77.6,64.8;Yüksek;54.26;UZUN_CIKIS_77km BINA_YOK_TAMPON_ALAN
+4835;Ula;Köprübaşı;60267;exact;2887;;28.1;strict;7;7;9;9;1;0;residential,tertiary,track,trunk;22.0,41.6,41.0,13.0,8.5,8.4,14.6;Düşük;15.21;UZUN_CIKIS_41km BINA_YOK_TAMPON_ALAN
+4821;Ula;Kıra;176763;exact;455;;28.2;strict;2;2;2;4;0;0;tertiary;50.3,27.9;Yüksek;48.64;UZUN_CIKIS_50km BINA_YOK_TAMPON_ALAN
+4822;Ula;Kızılağaç;176765;exact;1265;4;6.0;strict;5;5;6;12;0;13;residential,tertiary,trunk;12.8,39.7,19.0,18.0,60.5;Düşük;12.16;UZUN_CIKIS_60km
+4823;Ula;Kızılyaka;176767;exact;1542;2;28.2;strict;6;6;7;12;0;2;residential,service,tertiary,trunk;38.1,51.5,97.6,36.7,44.1,55.1;Düşük;7.57;UZUN_CIKIS_97km BINA_YOK_TAMPON_ALAN
+4825;Ula;Portakallık;176771;exact;417;28;4.7;strict;2;2;6;3;0;28;tertiary;36.5,47.6;Yüksek;48.56;UZUN_CIKIS_47km
+4826;Ula;Sarayyanı;176773;exact;582;2;28.2;strict;2;2;6;3;0;2;tertiary;50.7,36.0;Yüksek;45.95;UZUN_CIKIS_50km BINA_YOK_TAMPON_ALAN
+4828;Ula;Turgut;176777;exact;439;1;28.1;strict;3;3;3;5;1;1;tertiary,track;68.9,52.0,49.5;Orta;39.88;UZUN_CIKIS_68km BINA_YOK_TAMPON_ALAN
+4829;Ula;Yaylasöğüt;176779;exact;150;1;28.1;strict;1;1;4;6;0;1;residential,trunk;26.1;Çok yüksek;77.47;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4831;Ula;Yeşilova;176783;exact;145;1;28.2;strict;4;4;4;4;0;1;secondary,tertiary,unclassified;44.6,38.7,65.1,37.3;Orta;29.69;UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4830;Ula;Yeşilçam;176781;exact;523;57;26.1;strict;4;4;4;3;0;58;residential,tertiary,track;44.6,50.0,51.6,67.3;Düşük;13.22;CIKIS_YOLDAN_FAZLA UZUN_CIKIS_67km
+4813;Ula;Çiçekli;176747;exact;123;;28.2;strict;3;3;2;0;0;0;residential,secondary,track;24.9,45.3,26.3;Yüksek;42.57;COK_CIKIS_AZ_YOL YALNIZ_TALI_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_45km BINA_YOK_TAMPON_ALAN OSM_YOL_YOK
+4814;Ula;Çörüş;176749;exact;243;;28.2;strict;3;3;2;1;0;0;residential,tertiary,track,trunk;42.7,56.6,50.8;Orta;25.66;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_56km BINA_YOK_TAMPON_ALAN
+4812;Ula;Çıtlık;176745;exact;1152;1;28.2;strict;9;8;9;8;0;1;residential,track,trunk,unclassified;51.5,35.2,29.2,65.9,45.4,43.5,58.3,58.5;Düşük;8.43;UZUN_CIKIS_65km BINA_YOK_TAMPON_ALAN
+4824;Ula;Örnekköy;176769;exact;258;;28.2;strict;2;2;8;2;0;0;secondary,tertiary,trunk;46.8,39.9;Yüksek;44.41;UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4827;Ula;Şirinköy;176775;exact;221;66;41.5;strict;4;4;8;3;4;65;tertiary,track,trunk,unclassified;47.7,47.8,45.8,59.2;Orta;25.7;UZUN_CIKIS_59km
+4843;Yatağan;Akgedik;176795;exact;1094;1;28.1;strict;5;5;13;17;0;1;residential,tertiary,unclassified;4.1,3.0,2.9,2.7,6.4;Düşük;6.95;BINA_YOK_TAMPON_ALAN
+4882;Yatağan;Akyol;60271;exact;1947;1;28.1;strict;9;9;15;30;2;5;residential,service,tertiary,unclassified;8.1,14.7,32.5,4.7,4.4,21.0,81.1,39.5,44.3;Düşük;4.28;UZUN_CIKIS_81km BINA_YOK_TAMPON_ALAN
+4844;Yatağan;Alaşar;176797;exact;350;;28.1;strict;2;2;4;2;1;0;tertiary,track;7.5,14.5;Yüksek;45.65;BINA_YOK_TAMPON_ALAN
+4836;Yatağan;Atatürk;139618;exact;3685;44;36.3;strict;9;9;20;38;0;57;residential,tertiary,trunk,unclassified;20.1,32.8,80.1,15.4,3.1,41.0,2.9,7.6,43.7;Düşük;5.56;UZUN_CIKIS_80km
+4846;Yatağan;Bahçeyaka;176801;exact;526;;28.1;strict;3;3;4;5;2;0;residential,tertiary,track;4.8,3.6,18.4;Orta;24.46;BINA_YOK_TAMPON_ALAN
+4845;Yatağan;Bağyaka;176799;exact;268;1;28.1;strict;2;2;4;4;0;1;tertiary;12.1,19.4;Yüksek;41.73;BINA_YOK_TAMPON_ALAN
+4838;Yatağan;Bencik;176785;exact;1454;;28.1;strict;2;2;11;7;0;0;tertiary;23.4,18.1;Yüksek;49.95;BINA_YOK_TAMPON_ALAN
+4839;Yatağan;Bozarmut;176787;exact;2170;3;0.6;strict;2;2;8;1;0;3;tertiary,trunk,unclassified;3.5,19.5;Yüksek;43.43;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA KUCUK_ALAN
+4840;Yatağan;Bozüyük;176789;exact;964;1;28.1;strict;5;5;7;8;0;1;residential,tertiary,track;8.7,7.9,6.0,6.4,22.4;Düşük;9.96;BINA_YOK_TAMPON_ALAN
+4847;Yatağan;Cazkırlar;176803;exact;334;;28.1;strict;2;2;4;4;0;0;tertiary,unclassified;14.3,30.8;Yüksek;44.75;BINA_YOK_TAMPON_ALAN
+4837;Yatağan;Cumhuriyet;139619;exact;3940;2;28.1;strict;9;9;14;35;0;7;residential,tertiary,trunk,unclassified;7.1,3.8,3.7,80.8,31.7,14.3,44.5,40.6,20.9;Düşük;4.33;UZUN_CIKIS_80km BINA_YOK_TAMPON_ALAN
+4883;Yatağan;Dere;60272;exact;2928;;28.1;strict;10;9;13;28;0;1;residential,tertiary,unclassified;4.8,5.2,21.2,81.5,39.6,33.0,15.1,8.6,44.2;Düşük;5.02;UZUN_CIKIS_81km BINA_YOK_TAMPON_ALAN
+4850;Yatağan;Deştin;176809;exact;503;;28.1;strict;2;2;7;3;0;0;tertiary;15.4,12.4;Yüksek;49.73;BINA_YOK_TAMPON_ALAN
+4851;Yatağan;Doğanköy;176811;exact;231;;28.1;strict;2;2;3;1;2;0;tertiary;17.2,4.9;Orta;34.93;BINA_YOK_TAMPON_ALAN
+4852;Yatağan;Elmacık;176813;exact;602;;28.0;strict;2;2;3;5;0;0;tertiary;13.1,24.1;Yüksek;45.1;BINA_YOK_TAMPON_ALAN
+4853;Yatağan;Esenköy;176815;exact;216;;28.1;strict;2;2;2;2;0;0;tertiary;15.8,25.6;Yüksek;44.92;BINA_YOK_TAMPON_ALAN
+4854;Yatağan;Eskihisar;176817;exact;463;1;28.1;strict;3;3;5;14;0;1;residential,tertiary;11.0,24.2,10.5;Orta;28.53;BINA_YOK_TAMPON_ALAN
+4874;Yatağan;Gökgedik;176857;exact;310;1;28.0;strict;3;3;2;1;3;1;tertiary,track;22.6,19.3,46.3;Orta;23.4;UZUN_CIKIS_46km BINA_YOK_TAMPON_ALAN
+4855;Yatağan;Gökpınar;176819;exact;775;;28.1;strict;3;3;4;5;0;0;tertiary;4.9,8.7,3.4;Orta;20.54;BINA_YOK_TAMPON_ALAN
+4875;Yatağan;Hacıbayramlar;176859;exact;470;;28.0;strict;4;4;4;4;0;0;residential,tertiary;55.1,50.0,18.9,14.3;Düşük;14.03;UZUN_CIKIS_55km BINA_YOK_TAMPON_ALAN
+4876;Yatağan;Hacıveliler;176861;exact;276;;28.0;strict;2;2;2;3;0;0;tertiary;47.5,24.3;Yüksek;41.39;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4877;Yatağan;Hisarardı;176863;exact;321;;28.0;strict;1;1;3;1;0;0;tertiary;18.5;Çok yüksek;68.8;BINA_YOK_TAMPON_ALAN
+4856;Yatağan;Kadıköy;176821;exact;517;1;28.0;strict;4;4;4;10;0;1;residential,tertiary;34.7,23.2,18.8,43.3;Düşük;11.94;UZUN_CIKIS_43km BINA_YOK_TAMPON_ALAN
+4857;Yatağan;Kafacakaplancık;176823;exact;788;;28.0;strict;3;3;8;4;0;0;residential,tertiary;9.1,9.6,23.7;Orta;24.08;BINA_YOK_TAMPON_ALAN
+4858;Yatağan;Kapubağ;176825;exact;263;;28.1;strict;1;1;3;1;0;0;tertiary,unclassified;7.9;Çok yüksek;66.39;BINA_YOK_TAMPON_ALAN
+4878;Yatağan;Katrancı;176865;exact;647;1;28.1;strict;3;3;3;11;3;1;residential,tertiary,unclassified;47.0,36.4,30.5;Orta;36.92;UZUN_CIKIS_47km BINA_YOK_TAMPON_ALAN
+4859;Yatağan;Kavak;176827;exact;582;;28.0;strict;3;3;4;6;0;0;residential,secondary,tertiary;27.3,29.9,9.2;Orta;31.55;BINA_YOK_TAMPON_ALAN
+4884;Yatağan;Konak;60273;exact;1167;6;5.6;strict;9;9;17;25;0;10;residential,tertiary,unclassified;14.3,4.5,39.3,8.0,31.7,4.5,21.2,80.6,44.9;Düşük;3.91;UZUN_CIKIS_80km
+4860;Yatağan;Kozağaç;176829;exact;414;;28.1;strict;1;1;1;2;0;0;tertiary;25.4;Çok yüksek;80.14;BINA_YOK_TAMPON_ALAN
+4861;Yatağan;Köklük;176831;exact;431;1;28.1;strict;1;1;7;1;0;1;unclassified;14.1;Çok yüksek;69.64;BINA_YOK_TAMPON_ALAN
+4879;Yatağan;Kırıkköy;176867;exact;186;;28.0;strict;2;2;2;1;0;0;tertiary,track;51.1,24.2;Orta;34.24;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA UZUN_CIKIS_51km BINA_YOK_TAMPON_ALAN
+4862;Yatağan;Madenler;176833;exact;2360;202;45.2;strict;6;6;17;13;0;222;tertiary,trunk;2.7,5.9,7.0,2.1,2.7,5.6;Düşük;3.84;
+4863;Yatağan;Mesken;176835;exact;388;1;28.0;strict;2;2;3;2;0;1;tertiary;23.8,26.5;Yüksek;41.88;BINA_YOK_TAMPON_ALAN
+4864;Yatağan;Nebiköy;176837;exact;195;;28.0;strict;3;3;3;3;0;0;tertiary,trunk,unclassified;14.5,8.9,7.4;Orta;26.54;BINA_YOK_TAMPON_ALAN
+4841;Yatağan;Turgut;176791;exact;1512;4;12.3;strict;3;3;6;12;0;4;residential,tertiary,track;11.8,15.8,52.2;Orta;30.96;UZUN_CIKIS_52km
+4880;Yatağan;Turgutlar;176869;exact;252;1;28.0;strict;3;3;4;5;0;1;residential,tertiary;41.8,40.7,30.1;Orta;34.41;UZUN_CIKIS_41km BINA_YOK_TAMPON_ALAN
+4867;Yatağan;Yava;176843;exact;153;;28.0;strict;2;2;4;1;0;0;tertiary;13.1,16.9;Yüksek;47.83;COK_CIKIS_AZ_YOL CIKIS_YOLDAN_FAZLA BINA_YOK_TAMPON_ALAN
+4868;Yatağan;Yayla;176845;fuzzy;264;;28.1;strict;2;2;7;3;0;0;tertiary;27.6,13.6;Yüksek;41.36;BINA_YOK_TAMPON_ALAN
+4885;Yatağan;Yeni;60274;fuzzy;6776;2;28.1;strict;9;9;16;26;1;6;residential,tertiary,trunk,unclassified;6.8,4.5,31.7,4.0,46.6,80.7,40.9,21.1,12.8;Düşük;4.63;UZUN_CIKIS_80km BINA_YOK_TAMPON_ALAN
+4869;Yatağan;Yenikarakuyu;176847;exact;224;1;28.1;strict;2;2;9;3;0;1;residential,tertiary,trunk;6.9,5.5;Orta;34.12;BINA_YOK_TAMPON_ALAN
+4870;Yatağan;Yeniköy;176849;exact;285;1;28.1;strict;4;4;7;5;0;1;secondary,tertiary;5.2,4.8,34.7,19.1;Düşük;14.28;BINA_YOK_TAMPON_ALAN
+4842;Yatağan;Yeşilbağcılar;176793;exact;832;;28.1;strict;1;1;0;2;0;0;residential,track;15.3;Çok yüksek;77.27;BINA_YOK_TAMPON_ALAN
+4871;Yatağan;Yeşilköy;176851;exact;153;;28.1;strict;1;1;4;3;2;0;tertiary;14.5;Çok yüksek;71.44;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4872;Yatağan;Yukarıyayla;176853;exact;299;;28.0;strict;2;2;2;3;0;0;tertiary;22.6,63.8;Yüksek;50.15;UZUN_CIKIS_63km BINA_YOK_TAMPON_ALAN
+4881;Yatağan;Zeytinköy;176871;exact;436;;28.1;strict;3;3;4;10;2;0;residential,tertiary,unclassified;21.8,48.9,44.7;Orta;28;UZUN_CIKIS_48km BINA_YOK_TAMPON_ALAN
+4848;Yatağan;Çakırlar;176805;fuzzy;480;;28.0;strict;3;3;3;3;1;0;tertiary;18.2,19.0,39.6;Düşük;19.59;BINA_YOK_TAMPON_ALAN
+4873;Yatağan;Çamlıca;176855;fuzzy;327;;28.1;strict;1;1;2;1;0;0;tertiary,unclassified;25.2;Çok yüksek;79.76;BINA_YOK_TAMPON_ALAN
+4849;Yatağan;Çukuröz;176807;exact;215;;28.1;strict;1;1;2;3;0;0;residential,tertiary;17.2;Çok yüksek;77.13;AZ_CIKIS_COK_YOL BINA_YOK_TAMPON_ALAN
+4865;Yatağan;Şahinler;176839;exact;522;;28.1;strict;2;2;8;4;1;0;secondary,tertiary,trunk;5.3,5.1;Orta;39.08;BINA_YOK_TAMPON_ALAN
+4866;Yatağan;Şeref;176841;exact;529;;28.1;strict;3;3;9;8;0;0;tertiary;13.2,11.7,27.4;Orta;30.32;BINA_YOK_TAMPON_ALAN

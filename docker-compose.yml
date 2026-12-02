@@ -1,0 +1,117 @@
+# TAYERS yerel geliştirme ortamı (üç uygulama + veritabanı)
+#   docker compose up --build             -> db + backend + frontend + scheduler
+#                                            (scheduler: otomatik veri güncellemesi, D-083)
+#   docker compose run --rm analysis ...  -> analiz motoru (tek seferlik iş)
+#
+# Akış tek yönlüdür (Şartname Bölüm 6):
+#   analysis (yazar) -> db <- backend (okur, şemanın sahibi) <- frontend
+
+name: tayers
+
+x-db-env: &db-env
+  POSTGRES_DB: ${POSTGRES_DB:-tayers}
+  POSTGRES_USER: ${POSTGRES_USER:-tayers}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tayers_dev_only}
+
+services:
+  db:
+    restart: unless-stopped
+    # PostgreSQL 16 + PostGIS 3; amd64 ve arm64 (Apple Silicon) üzerinde çalışır.
+    build:
+      context: ./backend/docker/db
+    image: tayers-db:16
+    environment: *db-env
+    # Bilgisayara port AÇILMAZ: servisler veritabanına Docker'ın iç ağından (db:5432) ulaşır.
+    # Böylece bilgisayardaki başka PostgreSQL'lerle çakışmaz. Dışarıdan bağlanmak gerekirse
+    # (pgAdmin, yerel Python testleri): backend/docker/db/compose.db-port.yml dosyasına bakın.
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    restart: unless-stopped
+    build:
+      context: ./backend
+    # Bellek sınırı (D-085): JVM yığınını sınırın %75'iyle sınırlar (Dockerfile). Sınır olmasa JVM
+    # sanal makinenin belleğinin %75'ine kadar büyüyebilir ve OSM kesimine yer kalmaz.
+    mem_limit: 768m
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-tayers}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-tayers}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-tayers_dev_only}
+      TAYERS_CORS_ALLOWED_ORIGINS: ${TAYERS_CORS_ALLOWED_ORIGINS:-http://localhost:13000}
+    ports:
+      - "${BACKEND_PORT:-18080}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/actuator/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 30
+      start_period: 20s
+
+  frontend:
+    restart: unless-stopped
+    build:
+      context: ./frontend
+    mem_limit: 384m
+    environment:
+      TAYERS_API_BASE_URL: ${TAYERS_API_BASE_URL:-http://backend:8080}
+      TAYERS_TILES_DIR: /tiles
+    volumes:
+      # Haritanın karoları (D-104): analiz motoru yazar, ön yüz yalnızca okur.
+      - ./analysis/data/processed/tiles:/tiles:ro
+    ports:
+      - "${FRONTEND_PORT:-13000}:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  analysis:
+    build:
+      context: ./analysis
+    image: tayers-analysis:latest   # scheduler ile aynı imaj
+    profiles: ["tools"]
+    environment:
+      TAYERS_DB_DSN: postgresql://${POSTGRES_USER:-tayers}:${POSTGRES_PASSWORD:-tayers_dev_only}@db:5432/${POSTGRES_DB:-tayers}
+      TAYERS_CONFIG_PATH: /workspace/config/config.yaml
+      TAYERS_DATA_DIR: /workspace/data
+      TAYERS_FIRMS_MAP_KEY: ${TAYERS_FIRMS_MAP_KEY:-}
+    volumes:
+      - ./analysis/config:/workspace/config:ro
+      - ./analysis/data:/workspace/data
+      - ./analysis/reports:/workspace/reports
+    depends_on:
+      backend:
+        condition: service_healthy   # Flyway migration'ları backend açılışında uygulanır.
+
+  # Otomatik güncelleme (D-083): vakti gelen işleri sürekli çalıştırır; `docker compose up -d`
+  # ile diğer servislerle birlikte açılır. Durum: docker compose exec scheduler tayers jobs
+  scheduler:
+    build:
+      context: ./analysis
+    image: tayers-analysis:latest
+    command: ["scheduler"]
+    restart: unless-stopped
+    stop_grace_period: 30s
+    environment:
+      TAYERS_DB_DSN: postgresql://${POSTGRES_USER:-tayers}:${POSTGRES_PASSWORD:-tayers_dev_only}@db:5432/${POSTGRES_DB:-tayers}
+      TAYERS_CONFIG_PATH: /workspace/config/config.yaml
+      TAYERS_DATA_DIR: /workspace/data
+      TAYERS_FIRMS_MAP_KEY: ${TAYERS_FIRMS_MAP_KEY:-}
+    volumes:
+      - ./analysis/config:/workspace/config:ro
+      - ./analysis/data:/workspace/data
+      - ./analysis/reports:/workspace/reports
+    depends_on:
+      backend:
+        condition: service_healthy   # Flyway migration'ları backend açılışında uygulanır.
+
+volumes:
+  db-data:

@@ -1,0 +1,52 @@
+# --- Veri (büyük dosyalar depoya girmez; yerel arşivde tutulur) ---
+analysis/data/raw/**
+analysis/data/processed/**
+analysis/reports/**
+!analysis/data/raw/.gitkeep
+!analysis/data/processed/.gitkeep
+!analysis/reports/.gitkeep
+
+# --- Ortam ---
+.env
+*.local
+
+# --- İşletim sistemi / IDE ---
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.import_linter_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# --- Java / Maven ---
+**/target/
+
+# --- Node / Next.js ---
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Elle indirilip içe aktarılacak dosyalar (arşiv kopyası data/raw altındadır)
+analysis/data/*.xls
+analysis/data/*.xlsx
+analysis/data/*.csv
+analysis/data/*.zip
+frontend/public/vendor/
+
+# TUIK dosyalari depoya girmez (yeniden dagitim kosullari dogrulanmadi)
+analysis/data/inbox/

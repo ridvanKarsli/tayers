@@ -1,0 +1,112 @@
+.section {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3rem;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.heading {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 720;
+  color: var(--brand-strong);
+}
+
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.9rem;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.keyItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.keyItem span {
+  width: 0.7rem;
+  height: 0.45rem;
+  border-radius: 2px;
+}
+
+/* Gruplar sütunlara akar; harf grubu bölünmez. */
+.columns {
+  columns: 4 14rem;
+  column-gap: 2rem;
+}
+
+.group {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr;
+  break-inside: avoid;
+  margin-bottom: 0.9rem;
+}
+
+.letter {
+  margin: 0.32rem 0 0;
+  color: var(--text-faint);
+  font-weight: 700;
+  font-size: 0.85rem;
+  font-variation-settings: "wdth" 112;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0 0.5rem;
+  padding: 0.3rem 0.4rem 0.35rem;
+  margin-left: -0.4rem;
+  border-radius: var(--radius-s);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.row:hover {
+  background: var(--brand-soft);
+}
+
+.name {
+  font-weight: 560;
+}
+
+.count {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.bar {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 1px;
+  height: 4px;
+  margin-top: 0.2rem;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--surface-sunken);
+}
+
+.bar span {
+  flex-basis: 0;
+}

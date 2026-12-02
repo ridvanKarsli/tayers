@@ -1,0 +1,382 @@
+/*
+ * TAYERS tasarım belirteçleri.
+ *
+ * Renk: koyu çam yeşili kurumsal ana renk, sisli yeşilimsi zemin; risk için sarıdan kor
+ * kızılına giden ölçek (shared/assessment). Kor rengi yalnızca risk ve yerleşim içindir, süs
+ * olarak kullanılmaz.
+ * Yazı: Archivo (değişken; genişlik ekseniyle). Başlıklar geniş (wdth 112), sayılar dar (wdth 88).
+ * Yazı tipi dosyası sitenin içindedir; dışarıya bağlanılmaz (Şartname Bölüm 11).
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --font: "Archivo Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Zemin ve yüzey */
+  --bg: #f1f4f1;
+  --surface: #ffffff;
+  --surface-sunken: #e7ece8;
+  --border: #d3dcd6;
+  --border-strong: #b5c3ba;
+
+  /* Yazı */
+  --text: #11231e;
+  --text-muted: #4e5f58;
+  --text-faint: #6f7f78;
+
+  /* Kurum rengi */
+  --brand: #17483b;
+  --brand-strong: #0f332a;
+  --brand-soft: #dbe8e1;
+  --accent: #1f6b55;
+  --on-brand: #f2f7f4;
+
+  /* Durum */
+  --ok: #2c6e49;
+  --danger: #a53b2a;
+  --ember: #c4522a;
+  --notice-bg: #fbf4e2;
+  --notice-border: #e7d29c;
+
+  /* Logo */
+  --logo-tile: #123a2f;
+  --logo-route: #eef4f0;
+  --logo-safe: #9fd3bd;
+  --logo-ember: #e2703a;
+
+  /* Harita: il dışı zemin, il toprağı, sınırlar, yollar (MapCanvas bu belirteçleri okur) */
+  --map-bg: #e1e8e3;
+  --map-land: #fbfcfa;
+  --map-land-selected: #e4eee7;
+  --map-line: #8d9d94;
+  --map-line-selected: #17483b;
+  --map-road: #7c6f63;
+  --map-vegetation-opacity: 0.55;
+  --map-relief-opacity: 0.6;
+  --map-point-stroke: #ffffff;
+  --map-selected-stroke: #11231e;
+
+  /* Ölçü */
+  --header-height: 3.5rem;
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 16px;
+  --shadow-float: 0 1px 2px rgb(17 35 30 / 0.08), 0 8px 24px rgb(17 35 30 / 0.12);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --focus: 0 0 0 3px rgb(31 107 85 / 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c1613;
+    --surface: #13201c;
+    --surface-sunken: #0f1a17;
+    --border: #22342e;
+    --border-strong: #345047;
+    --text: #e4ece8;
+    --text-muted: #a1b4ab;
+    --text-faint: #7f948b;
+    --brand: #8fcbb3;
+    --brand-strong: #b4e0cd;
+    --brand-soft: #1b2f28;
+    --accent: #8fcbb3;
+    --on-brand: #0c1613;
+    --ok: #7dcc9c;
+    --danger: #f08f7c;
+    --ember: #ef8a5c;
+    --notice-bg: #2a2416;
+    --notice-border: #574a2a;
+    --logo-tile: #1a4a3c;
+    --map-bg: #0a120f;
+    --map-land: #17241f;
+    --map-land-selected: #20352d;
+    --map-line: #4d665c;
+    --map-line-selected: #8fcbb3;
+    --map-road: #b3a493;
+    --map-vegetation-opacity: 0.62;
+    --map-relief-opacity: 0.85;
+    --map-point-stroke: #0f1a17;
+    --map-selected-stroke: #f2f7f4;
+    --shadow-float: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.45);
+    --focus: 0 0 0 3px rgb(143 203 179 / 0.45);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.55;
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-variation-settings: "wdth" 112;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: var(--radius-s);
+}
+
+/* Sayılar: dar kesim, eşit genişlikli rakamlar (tablolar ve özet şeritleri kaymaz). */
+.num {
+  font-variation-settings: "wdth" 88;
+  font-variant-numeric: tabular-nums;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* -- Üst bant ---------------------------------------------------------------------------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--header-height);
+  padding: 0 1.25rem;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-brand {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.brand-text {
+  display: grid;
+  line-height: 1.05;
+}
+
+.brand-name {
+  font-weight: 750;
+  font-variation-settings: "wdth" 120;
+  font-size: 1.12rem;
+  letter-spacing: 0.06em;
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.92rem;
+}
+
+.site-nav a {
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius-s);
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--text);
+  background: var(--surface-sunken);
+}
+
+@media (max-width: 34rem) {
+  .brand-tagline {
+    display: none;
+  }
+}
+
+/* -- Alt bilgi --------------------------------------------------------------------------- */
+
+.site-footer {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.site-footer p {
+  margin: 0;
+  max-width: 60ch;
+}
+
+.site-footer a {
+  color: inherit;
+}
+
+/* -- Harita açılır penceresi (içerik popupContent.ts ile DOM olarak oluşturulur) -------- */
+
+/* Açılır pencere temayı izler: koyu temada da yazı zeminle karışmaz. */
+.maplibregl-popup-content {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-float);
+  font-family: var(--font);
+  line-height: 1.4;
+}
+
+.maplibregl-popup-close-button {
+  width: 1.6rem;
+  height: 1.6rem;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--surface);
+}
+
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--surface);
+}
+
+.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--surface);
+}
+
+.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: var(--surface);
+}
+
+.tayers-popup {
+  display: grid;
+  gap: 0.15rem;
+  padding-right: 0.75rem;
+  color: var(--text);
+  font-size: 0.86rem;
+}
+
+.tayers-popup strong {
+  font-size: 1rem;
+  font-variation-settings: "wdth" 108;
+}
+
+.tayers-popup span {
+  color: var(--text-muted);
+}
+
+.tayers-popup .tayers-popup-note {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+}
+
+.tayers-popup a {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.tayers-popup ul {
+  margin: 0.3rem 0;
+  padding-left: 1.1rem;
+}
+
+.maplibregl-ctrl-group {
+  border-radius: var(--radius-m) !important;
+  box-shadow: var(--shadow-float) !important;
+  background: var(--surface) !important;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top-color: var(--border) !important;
+}
+
+.maplibregl-ctrl-attrib,
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: color-mix(in srgb, var(--surface) 88%, transparent) !important;
+  color: var(--text-muted);
+}
+
+.maplibregl-ctrl-attrib a {
+  color: inherit !important;
+}
+
+.maplibregl-ctrl-scale {
+  background: color-mix(in srgb, var(--surface) 80%, transparent) !important;
+  border-color: var(--text-muted) !important;
+  color: var(--text-muted) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .maplibregl-ctrl-group button .maplibregl-ctrl-icon,
+  .maplibregl-ctrl-attrib-button {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,320 @@
+# TAYERS analiz ayarları
+# ---------------------------------------------------------------------------
+# Tüm eşik ve katsayılar burada tutulur; kodda sabit sayı bulunmaz.
+# Her değerin gerekçesi DECISIONS.md dosyasındadır.
+# Bir değer değiştiğinde `config_version` artırılır; sonuç tabloları hangi
+# ayar sürümünden üretildiklerini bu alanla kaydeder (Şartname Bölüm 8).
+# ---------------------------------------------------------------------------
+
+config_version: "2026.11.2"
+
+# Python analiz motorunun beklediği Flyway şema sürümü (Şartname Bölüm 6.1/5).
+expected_schema_version: "16"
+
+study_area:
+  # Sürüm 1a Muğla'dır (Şartname Bölüm 3); Türkiye geneline kademeli açılış (D-092).
+  # "*": TÜİK tablolarındaki 81 ilin hepsi.
+  provinces: ["*"]
+
+settlement_matching:            # Şartname Bölüm 7.1
+  max_levenshtein_distance: 2
+  # Aday OSM yer türleri, tercih sırasıyla: aynı adı taşıyan köy ile mezradan köy seçilir.
+  place_types: [village, hamlet, neighbourhood, suburb, quarter, isolated_dwelling]
+  # Bu türlerle eşleşen mahalleler kırsal sayılır (büyükşehirlerde eski köyler; D-034).
+  rural_place_types: [village, hamlet, isolated_dwelling]
+  # TÜİK'te karşılığı yoksa "nüfusu bilinmeyen mezra" olarak gösterilir.
+  hamlet_place_types: [hamlet, isolated_dwelling]
+  osm_name_tags: [name, "name:tr", alt_name, old_name, official_name]
+  # geoBoundaries ilçe sınırları sadeleştirilmiştir; sınıra yakın köyler için arama payı.
+  # Pay içinde kalan ama sınır dışındaki eşleşmeler "fuzzy" sayılır (Bölüm 7.1).
+  district_search_buffer_m: 2000
+  footprint_building_radius_m: 500
+  footprint_fallback_buffer_m: 300
+  # OSM'de kırsal binalar seyrek: 3 binanın zarfı köyü temsil etmez (Muğla'da 46 yerleşimde
+  # <5 ha'lık alan çıktı, D-068). Az binalı yerleşim 300 m'lik daireye düşer.
+  footprint_min_buildings: 10
+  # Zarf bina ağırlık merkezlerinden geçer; bina gövdelerini de içine alsın diye pay (D-036).
+  footprint_hull_margin_m: 15
+  # Zarf, noktanın çevresindeki bu yarıçaplı daireyle birleştirilir: köy merkezi ve yol
+  # düğümleri her zaman alanın içinde kalır (D-068).
+  footprint_core_buffer_m: 200
+  acceptance:
+    min_match_rate: 0.90
+    max_fuzzy_error_rate: 0.05
+    fuzzy_review_sample_size: 50
+    fuzzy_review_seed: 2026
+  # OSM noktası yerleşimin bugünkü yerini göstermiyorsa elle doğrulanmış konum (D-076).
+  # TÜİK koduna bağlıdır; gerekçe ve kaynak zorunludur; nokta en fazla bu kadar kayabilir.
+  location_override_max_shift_km: 10
+  location_overrides:
+    - tuik_code: "176793"   # Yatağan / Yeşilbağcılar
+      tuik_kind: "mahalle"
+      lat: 37.3670
+      lon: 28.0640
+      reason: >-
+        Kömür açık ocağı nedeniyle kamulaştırılıp Taşkesik mevkiindeki TOKİ konutlarına
+        taşındı; OSM noktası eski köy yerinde, maden sahasının kenarında kaldı.
+      source: >-
+        Takvim, 28.02.2011 "Belde dinamit"; uydu görüntüsü 2026-10-31 (yeni yerleşim ve
+        "Yeşilbağcılar Mahallesi TOKİ Camii"); OSM landuse=residential 304072712
+
+households:
+  # İl başına ortalama hanehalkı büyüklüğü TÜİK tablosundan okunur (source_household_sizes,
+  # D-091; dosya analysis/data/inbox/hanehalki/ klasörüne bırakılır). Buraya yazılan il
+  # değeri tablodakini bilinçli olarak geçersiz kılar; boş bırakılır.
+  average_size_by_province: {}
+
+road_graph:                     # Şartname Bölüm 7.2/1
+  excluded_highway_classes: [path, footway, cycleway, steps, pedestrian, bridleway]
+  subgraph_radius_km: 30
+  # OSM'de `lanes` etiketi nadir olduğundan kapasite yol sınıfından varsayılır.
+  # Birim: araç/saat/yön. Kaynak ve gerekçe: DECISIONS.md (D-009).
+  capacity_by_class:
+    motorway:       { lanes: 2, capacity_vph: 3600 }
+    trunk:          { lanes: 2, capacity_vph: 3000 }
+    primary:        { lanes: 1, capacity_vph: 1500 }
+    secondary:      { lanes: 1, capacity_vph: 1200 }
+    tertiary:       { lanes: 1, capacity_vph: 900 }
+    unclassified:   { lanes: 1, capacity_vph: 600 }
+    residential:    { lanes: 1, capacity_vph: 600 }
+    service:        { lanes: 1, capacity_vph: 400 }
+    track:          { lanes: 1, capacity_vph: 200 }
+  # Bağlantı yolları ana sınıfın kapasitesini alır; "road" sınıfı belirsiz yoldur (D-041).
+  class_aliases:
+    motorway_link: motorway
+    trunk_link: trunk
+    primary_link: primary
+    secondary_link: secondary
+    tertiary_link: tertiary
+    living_street: residential
+    road: unclassified
+  # Bu yüzey etiketli yollar "stabilize/orman yolu" (is_track) sayılır.
+  unpaved_surfaces: [unpaved, ground, dirt, earth, mud, sand, grass, gravel, fine_gravel, compacted]
+  # Yerleşim alanında yol düğümü yoksa en yakın düğüm bu mesafeden uzaksa yerleşim
+  # "değerlendirilemedi" olur (yol ağına bağlı değil).
+  max_source_distance_m: 1000
+  # Çıkış sayıları bu değerde kesilir ("10 ya da daha fazla"); sınıflama 1-4 ile ilgilenir (D-044).
+  max_counted_exits: 10
+
+safe_zone:                      # Şartname Bölüm 7.2/4-5
+  min_distance_km: 2.0
+  forest_check_radius_m: 500
+  max_forest_ratio: 0.10
+  relaxed_max_forest_ratio: 0.20
+  # tertiary eklendi (D-070): orman içi köylerin köy yoluyla bağlandığı tarım alanı da sığınaktır.
+  connecting_road_classes: [trunk, primary, secondary, tertiary]
+  district_fallback_road_classes: [trunk, primary]
+  # (b) kademesi: ilçe merkezine bu mesafedeki trunk/primary düğümleri.
+  district_center_radius_m: 3000
+
+forest:                         # Şartname Bölüm 7.2/11 ve 7.3
+  worldcover_forest_classes: [10, 20]
+  grid_aggregation_pixels: 12   # 12 × 10 m ≈ 100 m'lik orman oranı hücreleri
+  contact_radius_km: 1.0
+  contact_min_ratio: 0.30
+  contact_edge_distance_m: 200
+  contact_edge_cell_min_ratio: 0.50   # ~1 ha'lık hücrenin yarısı ormansa "orman var" (D-049)
+  exit_corridor_length_km: 5.0
+  exit_corridor_width_m: 100
+  forested_exit_min_ratio: 0.30
+  # Yangına yatkınlık (D-100, D-105): WorldCover çay, fındık ve meyve bahçelerini de "ağaç örtüsü"
+  # sayar. Ağaç/çalı pikseli, hücreye düşen CORINE sınıfının ağırlığıyla sayılır; ağırlık "bu ağaç
+  # ya da çalı pikseli yangına yatkın doğal örtü mü" sorusunun cevabıdır. CORINE 25 ha'dan küçük
+  # parçaları çevresine katar: tarım ve yerleşim sınıflarındaki ağaçların bir kısmı küçük çam ve
+  # maki parçalarıdır (Muğla: temasını kaybeden köylerin ağaçlarının %31'i 242'de, %16'sı 112'de).
+  # Listede olmayan sınıf 0'dır (222 meyve-narenciye-çay-fındık: sulanan, bakımlı bahçe).
+  fire_prone_weights:
+    312: 1.0    # iğne yapraklı orman (kızılçam, karaçam)
+    323: 1.0    # sert yapraklı bitki örtüsü (maki)
+    324: 1.0    # ormandan çalılığa geçiş
+    322: 1.0    # fundalık
+    313: 0.75   # karışık orman
+    321: 0.75   # doğal çayır (ağaç/çalı pikseli çoğunlukla maki)
+    311: 0.5    # geniş yapraklı orman (meşe, kayın)
+    243: 0.5    # doğal bitki örtüsüyle karışık tarım
+    242: 0.5    # karışık tarım (küçük çam/maki parçaları)
+    223: 0.5    # zeytinlik
+    333: 0.5    # seyrek bitki örtüsü
+    111: 0.25   # sürekli yerleşim (bahçe ve yol ağaçları)
+    112: 0.25   # kesintili yerleşim: orman–yerleşim ara yüzü
+    211: 0.25   # sulanmayan tarla (sınır ağaçları, küçük parçalar)
+    212: 0.25   # sulanan tarla
+    221: 0.25   # bağ
+    231: 0.25   # mera
+  missing_land_cover_weight: 1.0
+
+fire_history:                   # Şartname Bölüm 7.3/3
+  lookback_years: 10
+  radius_km: 5.0
+  firms_vegetation_type: 0
+  # VIIRS uydu serisi (D-088): Suomi NPP, NOAA-20'nin ilk gününe (2018-04-01) kadar; NOAA-20
+  # bugüne kadar. Uydular toplanmaz. SP'nin bittiği günden sonrası eşlenen hızlı üründen sayılır
+  # (D-083). MODIS (2026 sonu kapanıyor) 2021 olay doğrulaması için arşivde kalır (D-050).
+  firms_products: [VIIRS_SNPP_SP, VIIRS_NOAA20_SP]
+  # Hızlı üründe sanayi ayrımı yok: SP'de bitki örtüsü dışı sınıflanan kalıcı noktalara (1 km
+  # içinde en az 5 tespit; gaz bacası, fabrika) 1 km'den yakın hızlı ürün tespitleri sayılmaz.
+  # Değerler 2011-2022 SP maskesinin 2023-2025 SP verisinde denenmesiyle seçildi (D-083).
+  static_source_radius_m: 1000
+  static_source_min_detections: 5
+
+# Cova (2005) asgari çıkış tablosu (Şartname Bölüm 7.2). 301 alt sınırı,
+# kaynaktaki 300 çakışmasını gidermek için seçilmiştir (DECISIONS.md D-008).
+cova_min_exits:
+  - { min_households: 1,   max_households: 50,   min_exits: 1, max_households_per_exit: 50 }
+  - { min_households: 51,  max_households: 300,  min_exits: 2, max_households_per_exit: 150 }
+  - { min_households: 301, max_households: 600,  min_exits: 3, max_households_per_exit: 200 }
+  - { min_households: 601, max_households: null, min_exits: 4, max_households_per_exit: null }
+
+ucsb_comparison:                # Yalnızca karşılaştırma; sınıflamada kullanılmaz.
+  footprint_buffer_km: 1.0
+  excluded_road_classes: [residential, service, track]
+
+risk_score:                     # Tahliye risk puanı, mutlak ölçek (DECISIONS D-067)
+  # Blokların azami toplamı 100 olmak zorundadır (yükleyici bunu doğrular).
+  # Blok puanları doğrulama olay listesine bakılmadan, ilkeden belirlenmiştir.
+  points:
+    exit_count: { 0: 55, 1: 45, 2: 28, 3: 15, 4: 7 }   # 5 ve üstü çıkış: 0
+    exit_forest_max: 25          # en az ormanlı çıkışın koridor orman oranı × 25
+    capacity_deficit: 10         # Cova tablosuna göre çıkış sayısı yetersizse
+    surroundings_max: 5          # 1 km çevredeki orman oranı × 5
+    history_max: 5               # 10 yıllık yangın tespiti, doyumda 5
+    # VIIRS sayımında (D-088). MODIS'te 30'du; Muğla'da 5 km çevre sayımında MODIS ≥ 30 olan
+    # noktalarla VIIRS ≥ 100 olan noktalar aynı paydadır (54/1050).
+    history_saturation_count: 100
+  classes:
+    - { name: "Düşük",      min: 0,  max: 20 }
+    - { name: "Orta",       min: 20, max: 40 }
+    - { name: "Yüksek",     min: 40, max: 65 }
+    - { name: "Çok yüksek", min: 65, max: 100 }
+
+sensitivity:                    # Şartname Bölüm 7.4/3 (Sürüm 1b)
+  iterations: 200
+  weight_perturbation: 0.20
+  uncertain_class_change_rate: 0.30
+
+runtime:
+  # İl il paralel çalışan iş sayısı. 0 = çekirdek sayısı.
+  workers: 0
+
+# Otomatik güncelleme (D-083): `tayers scheduler` sürekli çalışır, vakti gelen işi yürütür.
+automation:
+  tick_s: 60
+  retry_after_min: 120
+  # Disk dolarsa veritabanı çöker; bundan az boş yer varken iş başlatılmaz (D-093).
+  min_free_disk_gb: 5
+  jobs:
+    # Sıra önemlidir: bir turda sınırlar → yollar → yangın zinciri tamamlanır.
+    # geoBoundaries il/ilçe sınırları: nadiren değişir, haftada bir bakılır.
+    boundaries-update: { interval_hours: 168 }
+    # Orman haritasının eksik karoları (alan genişleyince); var olanlar yeniden inmez.
+    worldcover-update: { interval_hours: 168 }
+    # TÜİK nüfusları indirilemez (MEDAS'ın API'si yok): analysis/data/inbox/tuik/ klasörüne
+    # bırakılan .xls dosyaları işlenir; yeni yıl yayımlanıp (şubat) girilmemişse iş uyarır.
+    tuik-update: { interval_hours: 24 }
+    # OSM'i indir (Geofabrik günde bir yayımlar) → eski kopyaları sil → güncel olmayan illeri
+    # yeniden eşleştir ve çekirdek motoru çalıştır. Elle içe aktarılan TÜİK dosyası da burada
+    # işlenir. Yangın riskini fire-update en geç bir saatte yeniler.
+    osm-update: { interval_hours: 1 }
+    # FIRMS'i indir → yangın tablosunu yükle → güncel olmayan illerin yangın riskini hesapla.
+    # Saatlik kontrol ucuzdur (değişmeyen adım atlanır): çekirdek motor bir ili yeniden hesaplayınca
+    # o ilin yangın riski en geç bir saatte yenilenir. Süren dönem dosyaları günde bir iner.
+    fire-update: { interval_hours: 1 }
+  # OSM Türkiye ~650 MB ve her gün değişir: son 2 kopya diskte kalır, öncekiler silinir (kaydı kalır).
+  keep_copies: { osm: 2 }
+  # Sayılan yangın verisinin (MODIS_NRT) son günü 10 günden eskiyse iş "hatalı" kapanır: kaynak
+  # hata vermeden yeni gün eklemeyi bırakmış olabilir (MODIS'in sonu, D-083).
+  fire_data_max_age_days: 10
+  publish_gate:
+    max_class_change_ratio: 0.10
+    max_scored_drop_ratio: 0.05
+    max_detection_drop_ratio: 0.02
+    max_settlement_change_ratio: 0.05
+    max_exit_change_ratio: 0.10
+
+# ---------------------------------------------------------------------------
+# Veri kaynakları (Şartname Bölüm 5). `tayers fetch <kaynak>` ile indirilir.
+# Adresler yayıncıların resmî dağıtım noktalarıdır; değişirse yalnızca burası değişir.
+# ---------------------------------------------------------------------------
+# Haritanın Türkiye geneli resim karoları (D-104): orman (10 m WorldCover × CORINE ağırlığı) ve
+# arazi kabartması (30 m yükseklik). ~15 m'lik piksel (z13); harita bunun üstünü büyütür.
+map_tiles:
+  min_zoom: 6
+  max_zoom: 13
+  relief_max_zoom: 13
+
+data_sources:
+  # Raster karolarının (WorldCover, DEM) alanı: Muğla il sınırı + yol ağı yarıçapı (30 km).
+  # OSM kesiti de bu payla alınır; güvenli bölge aranan her düğümün orman verisi olmalı (D-042).
+  study_bbox: { min_lon: 26.75, min_lat: 36.0, max_lon: 30.15, max_lat: 37.9 }
+
+  osm:
+    index_url: "https://download.geofabrik.de/index-v1.json"
+    region_id: "turkey"
+
+  geoboundaries:
+    api_url: "https://www.geoboundaries.org/api/current/gbOpen"
+    iso3: "TUR"
+    levels: ["ADM1", "ADM2"]
+    # Resmî ad TÜİK'tir; geoBoundaries'in farklı yazdığı adlar yüklemede çevrilir (D-081).
+    # Merkez ilçeler ("Adıyaman merkez", "Bilecik (merkez)") kuralla "Merkez" olur; yalnızca
+    # kuralın kapsamadığı farklar buraya yazılır. Yükleme kalan farkları raporlar.
+    province_aliases:
+      "Hakkâri": "Hakkari"
+    district_aliases:
+      - { province: "Antalya", geo: "İbradi", tuik: "İbradı" }
+      - { province: "Erzincan", geo: "Ilıç", tuik: "İliç" }
+      - { province: "Giresun", geo: "Giresun District", tuik: "Merkez" }
+      - { province: "Isparta", geo: "Şarkîkaraağaç", tuik: "Şarkikaraağaç" }
+      - { province: "Kütahya", geo: "Gediz Merkez", tuik: "Gediz" }
+      - { province: "Kırıkkale", geo: "Karakeçeli", tuik: "Karakeçili" }
+      - { province: "Niğde", geo: "Ulukisla", tuik: "Ulukışla" }
+      - { province: "Çanakkale", geo: "Ayvacik", tuik: "Ayvacık" }
+      - { province: "Çanakkale", geo: "Imbros", tuik: "Gökçeada" }
+      - { province: "İstanbul", geo: "Prince Islands", tuik: "Adalar" }
+
+  worldcover:
+    base_url: "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map"
+    tile_degrees: 3
+    file_template: "ESA_WorldCover_10m_2021_v200_{tile}_Map.tif"
+    # Türkiye geneli (D-090): orman oranı her ilde gerekir; karolar bir kez iner (~2-3 GB).
+    bbox: { min_lon: 25.6, min_lat: 35.8, max_lon: 44.9, max_lat: 42.2 }
+
+  # CORINE Land Cover 2018, 100 m (© Avrupa Birliği, Copernicus Arazi İzleme Hizmeti, EEA; D-100).
+  # 1°'lik karolar, 0,001° piksel: orman ızgarasının hücresiyle aynı ağ.
+  corine:
+    image_service_url: "https://land.discomap.eea.europa.eu/arcgis/rest/services/Land/CLC_accounting_layer_2018/ImageServer"
+    tile_degrees: 1
+    pixels_per_degree: 1000
+    bbox: { min_lon: 25.6, min_lat: 35.8, max_lon: 44.9, max_lat: 42.2 }
+
+  copernicus_dem:
+    glo30_base_url: "https://copernicus-dem-30m.s3.amazonaws.com"
+    glo90_base_url: "https://copernicus-dem-90m.s3.amazonaws.com"
+    # Haritanın kabartma karoları (D-104) köy ölçeğinde 30 m ister: GLO-30, Türkiye geneli ~5 GB.
+    prefer_glo90: false
+    bbox: { min_lon: 25.6, min_lat: 35.8, max_lon: 44.9, max_lat: 42.2 }
+
+  firms:
+    # MAP_KEY: TAYERS_FIRMS_MAP_KEY ortam değişkeni (ücretsiz).
+    api_url: "https://firms.modaps.eosdis.nasa.gov/api/area/csv"
+    # Ürün başına ilk ve son gün; indirilecek yıllar ve aylar buradan hesaplanır (D-083).
+    availability_url: "https://firms.modaps.eosdis.nasa.gov/api/data_availability/csv"
+    # İstek sayısı alana değil gün sayısına bağlı: Türkiye'nin tamamı Muğla ile aynı sürede
+    # iner. Etiket dosya adına girer (MODIS_SP_TUR_2021.csv). DECISIONS D-031.
+    area:
+      label: "TUR"
+      bbox: { min_lon: 25.6, min_lat: 35.8, max_lon: 44.9, max_lat: 42.2 }
+    # 2021 Manavgat doğrulaması için 10 yıllık geçmiş gerekir (Bölüm 10.2/4).
+    # VIIRS S-NPP standart arşivi 2012-01-20'de başlar.
+    # Standart (SP) arşiv 2-3 ay gecikir; aradaki günleri hızlı (NRT) ürün doldurur.
+    # Tamamlanmış yıllar/aylar bir kez indirilir, süren dönem her çalıştırmada yenilenir.
+    products:
+      - { id: "MODIS_SP", first_year: 2011, near_real_time: "MODIS_NRT" }
+      - { id: "VIIRS_SNPP_SP", first_year: 2012, near_real_time: "VIIRS_SNPP_NRT" }
+      # Suomi NPP'nin halefi; aynı VIIRS algılayıcısı, standart arşivi 2018-04'te başlar (D-088).
+      - { id: "VIIRS_NOAA20_SP", first_year: 2018, near_real_time: "VIIRS_NOAA20_NRT" }
+    day_range: 5
+    request_pause_s: 0.3
+    # Sınır: 5000 istek / 10 dakika. Aşılırsa pencere dolana kadar beklenir.
+    rate_limit_wait_s: 600
+    rate_limit_retries: 3

@@ -1,0 +1,1 @@
+"""OpenStreetMap kesiti (osmium-tool)."""

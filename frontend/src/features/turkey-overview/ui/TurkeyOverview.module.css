@@ -1,0 +1,239 @@
+/* Giriş: tam genişlik harita; panel solda, harita onu taşır. */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: min(38rem, calc(100dvh - var(--header-height) - 5.5rem));
+  background: var(--surface-sunken);
+  border-bottom: 1px solid var(--border);
+  isolation: isolate;
+}
+
+.map {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.panel {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  display: grid;
+  gap: 1.1rem;
+  width: 26rem;
+  /* Sol kenar aşağıdaki sayılar ve il dizini ile aynı sütunda. */
+  margin: 1.5rem 0 1.5rem max(1.5rem, calc((100% - 72rem) / 2 + 1.5rem));
+  padding: 1.6rem 1.6rem 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow-float);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.7rem, 2.6vw, 2.25rem);
+  font-weight: 760;
+  color: var(--brand-strong);
+}
+
+.lead {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0.25rem;
+  background: var(--surface-sunken);
+  border-radius: var(--radius-m);
+}
+
+.metric {
+  padding: 0.55rem 0.6rem;
+  border: 0;
+  border-radius: calc(var(--radius-m) - 3px);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-wrap: balance;
+  transition:
+    background-color 180ms var(--ease-out),
+    color 180ms var(--ease-out);
+}
+
+.metric:hover {
+  color: var(--text);
+}
+
+.metric[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--brand-strong);
+  box-shadow: 0 1px 2px rgb(17 35 30 / 0.12);
+}
+
+.legend {
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.legend figcaption {
+  margin-bottom: 0.45rem;
+  font-weight: 650;
+}
+
+/* Basamaklar bir şerit: renkler yan yana, aralıklar altında. */
+.ramp {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font-variation-settings: "wdth" 88;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.74rem;
+  line-height: 1.25;
+}
+
+.ramp li {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.ramp span {
+  height: 0.6rem;
+}
+
+.ramp li:first-child span {
+  border-radius: 3px 0 0 3px;
+}
+
+.ramp li:last-child span {
+  border-radius: 0 3px 3px 0;
+}
+
+.none {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.55rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.74rem;
+}
+
+.none span {
+  width: 0.8rem;
+  height: 0.6rem;
+  border-radius: 2px;
+}
+
+.note {
+  margin: 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 0.8rem;
+}
+
+/* Üzerine gelinen il: haritanın alt kenarında, haritayı örtmeden. */
+.readout {
+  position: absolute;
+  z-index: 1;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  max-width: calc(100% - 2.5rem);
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  box-shadow: var(--shadow-float);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.readout:empty {
+  display: none;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+/* Genel sayılar: kart değil, tek şerit; sayı büyük ve dar, açıklaması altında. */
+.totals {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.6rem 1.5rem;
+}
+
+.total {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.1rem;
+  padding: 0 1.25rem;
+  border-left: 1px solid var(--border);
+}
+
+.total:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.total dt {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.total dd {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--brand-strong);
+}
+
+@media (max-width: 52rem) {
+  .hero {
+    display: block;
+    min-height: 0;
+  }
+
+  .map {
+    position: relative;
+    height: 15rem;
+  }
+
+  .panel {
+    width: auto;
+    margin: -2rem 1rem 1rem;
+    padding: 1.25rem;
+  }
+
+  .readout {
+    top: 1rem;
+    bottom: auto;
+    right: 1rem;
+  }
+
+  .totals {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1.25rem;
+    padding: 1.25rem 1rem;
+  }
+
+  .total:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}

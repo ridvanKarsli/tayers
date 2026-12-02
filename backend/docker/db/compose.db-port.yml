@@ -1,0 +1,10 @@
+# İsteğe bağlı: veritabanını bilgisayardan erişilebilir yapar (pgAdmin, yerel Python testleri).
+#
+#   docker compose -f docker-compose.yml -f backend/docker/db/compose.db-port.yml up -d db
+#
+# Port .env içindeki POSTGRES_PORT ile değiştirilebilir (varsayılan 55432; yaygın
+# 5432/5433 portlarıyla çakışmaması için seçildi).
+services:
+  db:
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-55432}:5432"

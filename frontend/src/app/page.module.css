@@ -1,0 +1,112 @@
+.main {
+  width: 100%;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  font-weight: 760;
+  color: var(--brand-strong);
+}
+
+.lead {
+  margin: 0.4rem 0 1.5rem;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.heading {
+  font-size: 1.15rem;
+  margin: 0 0 0.6rem;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.card:hover,
+.card:focus-visible {
+  border-color: var(--accent);
+}
+
+.name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.count {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.error {
+  color: var(--danger);
+}
+
+.notice {
+  margin-top: 2rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--notice-border);
+  border-radius: 8px;
+  background: var(--notice-bg);
+  font-size: 0.9rem;
+}
+
+/* Lisanslar: atıf solda, lisans sağda; satırlar ince çizgiyle ayrılır. */
+.credits {
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.credits > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 14rem);
+  gap: 0.25rem 1.5rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.credits dd {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-m);
+  background: var(--brand);
+  color: var(--on-brand);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--brand-strong);
+}
+
+@media (max-width: 40rem) {
+  .credits > div {
+    grid-template-columns: 1fr;
+  }
+}
